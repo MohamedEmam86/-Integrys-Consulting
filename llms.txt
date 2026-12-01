@@ -1,6 +1,6 @@
 # Integrys Consulting (إنتيجريس للاستشارات)
 
-> Integrys Consulting is an Egyptian advisory firm based in Cairo, specialised in regulatory compliance, anti-money laundering (AML/CFT), sanctions screening, KYC/KYB, governance, risk and ESG for banks, finance companies and payment service providers regulated by the Central Bank of Egypt (CBE) and the Financial Regulatory Authority (FRA). Integrys develops ComplyNex (كومبلاينيكس), an Egyptian sanctions screening and compliance platform with Arabic-native name matching.
+> Integrys Consulting is an Egyptian advisory firm based in Cairo, specialised in regulatory compliance, anti-money laundering (AML/CFT), sanctions screening, KYC/KYB, governance, risk and ESG for banks, finance companies and payment service providers regulated by the Central Bank of Egypt (CBE) and the Financial Regulatory Authority (FRA). Integrys also advises on ESG, sustainability reporting and carbon footprint, and develops ComplyNex (كومبلاينيكس), an Egyptian sanctions screening and compliance platform with Arabic-native name matching.
 
 Contact: info@integrysconsult.com · Cairo, Egypt · LinkedIn: https://www.linkedin.com/company/integrys-consulting
 Founder: Mohamed Emam (محمد إمام) · Partner: Hussein El Gaafary (حسين الجعفري)
@@ -17,7 +17,26 @@ Founder: Mohamed Emam (محمد إمام) · Partner: Hussein El Gaafary (حسي
 - [Due diligence readiness](https://integrysconsult.com/due-diligence-readiness.html)
 - [ESG reporting](https://integrysconsult.com/esg-reporting.html) and [carbon footprint](https://integrysconsult.com/carbon-footprint.html)
 
+## ESG, sustainability and carbon footprint (Integrys Consulting)
+- [Carbon footprint consulting in Egypt (English)](https://integrysconsult.com/carbon-footprint-consulting-egypt-en.html): Scope 1 and 2 carbon footprint reports under FRA Resolution No. 36 of 2026.
+- [Carbon footprint consulting (Arabic)](https://integrysconsult.com/carbon-footprint-consulting-egypt.html)
+- [ESG and sustainability consulting (English)](https://integrysconsult.com/esg-consulting-egypt.html): ESG and TCFD disclosures under FRA Decrees 107 and 108 of 2021.
+- [ESG and sustainability consulting (Arabic)](https://integrysconsult.com/esg-sustainability-consulting-egypt.html)
+
+## Governance and risk
+- [Corporate governance consulting (Arabic)](https://integrysconsult.com/governance-consulting-egypt.html)
+- [Enterprise risk management consulting (Arabic)](https://integrysconsult.com/risk-management-consulting-egypt.html)
+
+## Guides
+- [AML in Egypt: Law No. 80 of 2002 (English)](https://integrysconsult.com/aml-egypt-guide.html)
+- [AML law guide (Arabic)](https://integrysconsult.com/aml-law-egypt-guide.html)
+- [Sanctions lists guide (Arabic)](https://integrysconsult.com/sanctions-lists-guide.html)
+
 ## ComplyNex platform (كومبلاينيكس)
+- [Compliance management system (Arabic)](https://integrysconsult.com/compliance-management-system-egypt.html)
+- [Sanctions screening software (English)](https://integrysconsult.com/sanctions-screening-software-egypt-en.html)
+- [Sanctions screening system (Arabic)](https://integrysconsult.com/sanctions-screening-software-egypt.html)
+- [Carbon footprint software (Arabic)](https://integrysconsult.com/carbon-footprint-software-egypt.html)
 - [ComplyNex overview](https://integrysconsult.com/complynex.html): sanctions and PEP screening, AML, transaction monitoring, governance, ESG and CBE/FRA reporting, hostable on the client's own servers.
 - [Arabic name sanctions screening (Arabic)](https://integrysconsult.com/arabic-name-screening.html): how ComplyNex handles Arabic spelling and transliteration variants (e.g. «عبد الرحمن» vs «عبدالرحمن», Mohamed/Muhammad).
 
