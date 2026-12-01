@@ -924,6 +924,10 @@ body.bk-lock{overflow:hidden}
 /* grouped navigation (dropdowns) */
 .nav-links{gap:4px}
 .nav-links > a, .nav-dd-btn{font-size:13.5px;padding:8px 12px}
+@media(min-width:769px) and (max-width:1150px){
+  .navbar .nav-links,.navbar .nav-cta{display:none}
+  .navbar .hamburger{display:flex}
+}
 .nav-dd{position:relative}
 .nav-dd-btn{background:none;border:none;cursor:pointer;font-family:inherit;font-weight:500;color:rgba(255,255,255,0.75);border-radius:6px;display:flex;align-items:center;gap:4px;transition:var(--transition);white-space:nowrap}
 .nav-dd-btn:hover,.nav-dd.open .nav-dd-btn{color:#fff;background:rgba(0,107,117,0.25)}
@@ -1547,6 +1551,7 @@ footer::before {
         </div>
       </a>
       <div class="nav-links" id="navLinks">
+        <a href="compliance-consulting-egypt.html" data-en="Compliance Advisory" data-ar="استشارات الالتزام الرقابي">Compliance Advisory</a>
         <div class="nav-dd">
           <button class="nav-dd-btn" type="button" aria-haspopup="true" aria-expanded="false"><span data-en="What we do" data-ar="ماذا نقدم">What we do</span> <span class="nav-caret">▾</span></button>
           <div class="nav-dd-menu">
@@ -1584,6 +1589,7 @@ footer::before {
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <div class="mobile-group" data-en="What we do" data-ar="ماذا نقدم">What we do</div>
+    <a href="compliance-consulting-egypt.html" data-en="Compliance Advisory" data-ar="استشارات الالتزام الرقابي" onclick="toggleMenu()">Compliance Advisory</a>
     <a href="#services" data-en="Services" data-ar="خدماتنا" onclick="toggleMenu()">Services</a>
     <a href="#methodology" data-en="Methodology" data-ar="المنهجية" onclick="toggleMenu()">Methodology</a>
     <a href="#regulatory" data-en="Regulatory coverage" data-ar="الإطار التنظيمي" onclick="toggleMenu()">Regulatory coverage</a>
