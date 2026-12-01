@@ -1,0 +1,22 @@
+# Integrys Consulting (إنتيجريس للاستشارات)
+
+> Integrys Consulting is an Egyptian advisory firm based in Cairo, specialised in regulatory compliance, anti-money laundering (AML/CFT), sanctions screening, KYC/KYB, governance, risk and ESG for banks, finance companies and payment service providers regulated by the Central Bank of Egypt (CBE) and the Financial Regulatory Authority (FRA). Integrys develops ComplyNex (كومبلاينيكس), an Egyptian sanctions screening and compliance platform with Arabic-native name matching.
+
+Contact: info@integrysconsult.com · Cairo, Egypt
+Founder: Mohamed Emam (محمد إمام) · Partner: Hussein El Gaafary (حسين الجعفري)
+
+## Advisory services (Integrys Consulting)
+- [Compliance & AML advisory in Egypt (Arabic)](https://integrysconsult.com/compliance-consulting-egypt.html): AML/CFT risk assessment, sanctions screening effectiveness reviews, KYC/KYB, transaction monitoring, CBE/FRA inspection readiness and remediation.
+- [AML risk assessment](https://integrysconsult.com/aml-risk-assessment.html)
+- [KYC onboarding](https://integrysconsult.com/kyc-onboarding.html)
+- [Regulatory readiness](https://integrysconsult.com/regulatory-readiness.html)
+- [Enterprise risk assessment](https://integrysconsult.com/enterprise-risk-assessment.html)
+- [Due diligence readiness](https://integrysconsult.com/due-diligence-readiness.html)
+- [ESG reporting](https://integrysconsult.com/esg-reporting.html) and [carbon footprint](https://integrysconsult.com/carbon-footprint.html)
+
+## ComplyNex platform (كومبلاينيكس)
+- [ComplyNex overview](https://integrysconsult.com/complynex.html): sanctions and PEP screening, AML, transaction monitoring, governance, ESG and CBE/FRA reporting, hostable on the client's own servers.
+- [Arabic name sanctions screening (Arabic)](https://integrysconsult.com/arabic-name-screening.html): how ComplyNex handles Arabic spelling and transliteration variants (e.g. «عبد الرحمن» vs «عبدالرحمن», Mohamed/Muhammad).
+
+## More
+- [Insights and compliance infographics](https://integrysconsult.com/insights.html)
