@@ -1,0 +1,18 @@
+.service-nav { background: var(--nav); color: white; }
+.service-nav .wrap-n { display: flex; align-items: center; gap: .8rem; padding-block: .85rem; }
+.service-nav img { width: 2.2rem; height: 2.2rem; border-radius: .4rem; }
+.service-nav a { text-decoration: none; font-weight: 700; }
+.service-nav a:last-child { margin-inline-start: auto; text-decoration: underline; }
+.service-hero { background: var(--wash); border-bottom: 1px solid var(--line); padding-block: clamp(2rem, 6vw, 4.5rem); }
+.service-hero h1 { max-width: 23ch; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.35; color: var(--nav); }
+.service-hero p { margin-block: 1rem 1.5rem; font-size: 1.2rem; }
+.service-action { display: inline-block; padding: .65rem 1.3rem; background: var(--teal); border-radius: .45rem; color: white; text-decoration: none; font-weight: 700; }
+.service-copy { padding-block: 1rem 3.5rem; font-size: 1.08rem; line-height: 1.9; }
+.service-copy section, .service-copy aside { margin-block: 2rem; }
+.service-copy h2, .service-copy dt { color: var(--nav); }
+.service-copy h2 { line-height: 1.5; margin-bottom: .5rem; }
+.service-copy dt { font-weight: 700; margin-top: .85rem; }
+.service-copy aside { border-inline-start: 4px solid var(--teal); background: var(--wash); padding: 1.35rem; }
+.service-copy figure { margin-top: 1.4rem; }
+.service-copy img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .5rem; }
+.service-copy figcaption { font-size: .95rem; }
