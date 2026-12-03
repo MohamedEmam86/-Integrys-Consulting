@@ -1,0 +1,115 @@
+.section-name {
+  display: inline-flex;
+  align-items: center;
+  gap: .38em;
+  font-size: clamp(16px, 1.25vw, 19px);
+  font-weight: 650;
+  line-height: 1.45;
+}
+.topic-icon {
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+  color: var(--section-tone);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dd > button, .nav-dd > .nav-dd-btn {
+  padding: 8px 5px;
+  border-radius: 4px;
+}
+.dd.open > button, .nav-dd:is(:hover, .open, :focus-within) > button,
+.mmenu details[open] > summary, .mobile-menu details[open] > summary {
+  box-shadow: inset 0 -2px #79ddbb;
+}
+.mmenu summary .section-name, .mobile-menu summary .section-name {font-size: 18px}
+.navbar .container, .nav .wrap {max-width: 1510px}
+.nav .wrap {gap: 9px}
+.links .section-name > span, .nav-links .section-name > span {
+  max-inline-size: 10ch;
+  white-space: normal;
+  text-align: start;
+  line-height: 1.2;
+}
+.topic-emblem {width: min(100%, 484px); margin-inline: auto; text-align: center}
+.topic-space {position: relative; width: 100%; aspect-ratio: 1}
+.topic-core {
+  position: absolute;
+  inset: 33%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #f6fafc;
+  box-shadow: 0 0 0 7px #75d8b910, 0 0 36px #6ce2bc26;
+}
+.topic-core img {width: 72%; height: auto}
+.topic-wheel {
+  position: absolute;
+  inset: 16%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  border: 1px solid #4d877e;
+  border-radius: 50%;
+  direction: ltr;
+  animation: topic-turn 23s linear infinite;
+}
+.topic-wheel li {position: absolute; width: max-content; transform: translate(-50%, -50%)}
+.orbit-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 9px;
+  font-size: clamp(15px, 1.25vw, 19px);
+  line-height: 1.2;
+  font-weight: 650;
+  border-radius: 9px;
+  color: #edf5f8;
+  border: 1px solid #385564;
+  background: #102435;
+  animation: topic-turn 23s linear infinite reverse;
+}
+html[lang="ar"] .orbit-label {flex-direction: row-reverse}
+.orbit-label .topic-icon {width: 16px; height: 16px}
+.topic-wheel.paused, .topic-wheel.paused .orbit-label {animation-play-state: paused}
+@keyframes topic-turn {to {transform: rotate(1turn)}}
+.orbit-toggle {
+  cursor: pointer;
+  background: #102837;
+  color: #d9ece7;
+  border: 1px solid #52766e;
+  border-radius: 24px;
+  font: inherit;
+  font-size: 14px;
+  padding: 7px 15px;
+}
+.orbit-toggle:hover {background: #1b3947}
+@media (max-width: 1320px) {
+  .nav .links, .nav .btn, .navbar .nav-links, .navbar .nav-cta {display: none}
+  .nav .lang {margin-inline-start: auto}
+  .nav .burger {display: block; margin-inline-start: 0}
+  .navbar .hamburger {display: flex}
+}
+@media (max-width: 1000px) {.topic-emblem {max-width: 385px}}
+@media (max-width: 600px) {
+  .nav .wrap {gap: 6px; padding-inline: 10px}
+  .nav .brand {gap: 6px}
+  .nav .lang {padding-inline: 8px}
+  .navbar .container {padding-inline: 10px}
+  .navbar .nav-inner, .navbar .nav-logo {gap: 6px}
+  .navbar .lang-btn {padding-inline: 8px}
+  .topic-wheel {inset: 16%}
+  .orbit-label {max-width: 104px; gap: 4px; padding: 5px; font-size: 15px}
+  .orbit-label .topic-icon {width: 14px; height: 14px}
+  .orbit-toggle {min-height: 44px}
+}
+@media (prefers-reduced-motion: reduce) {
+  .topic-wheel, .orbit-label {animation: none}
+  .orbit-toggle {display: none}
+}
+.no-js .orbit-toggle {display: none}
+.no-js .topic-wheel, .no-js .orbit-label {animation-play-state: paused}
