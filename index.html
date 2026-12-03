@@ -175,10 +175,16 @@ html[dir=rtl] .pill{padding:6px 6px 6px 14px}
 .pill.gold{border-color:rgba(201,162,74,.4);background:rgba(201,162,74,.06)}
 .pill.gold i{background:var(--gold)}
 h1{font-size:clamp(42px,6vw,82px);line-height:1.04;letter-spacing:-1.5px;margin:0 0 22px;font-weight:800}
-html[dir=rtl] h1{letter-spacing:0;line-height:1.25}
+.type-copy[lang=en] h1{letter-spacing:-1.5px;line-height:1.04}
 .grad{background:linear-gradient(100deg,#E8FFF1 0%,var(--green) 35%,var(--teal) 60%,var(--blue) 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s ease-in-out infinite}
 @keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 .sub{font-size:19px;line-height:1.65;color:var(--muted);max-width:560px;margin:0 0 34px;min-height:3.3em}
+.hero .wrap{width:100%}.hero .wrap>div{min-width:0}
+.type-stage{display:grid}.type-stage>div{grid-area:1/1;min-width:0}.type-measure{visibility:hidden;pointer-events:none}
+.type-copy[lang=ar],.type-measure[lang=ar]{font-family:var(--font-ar)}
+.type-stage [lang=ar] h1,.type-stage [lang=ar] .type-heading{letter-spacing:0;line-height:1.25}
+.type-heading{font-size:clamp(42px,6vw,82px);line-height:1.04;letter-spacing:-1.5px;margin:0 0 22px;font-weight:800}
+#pauseType{background:transparent;color:var(--muted);border:0;border-inline-start:1px solid var(--line);padding:0 10px;font:inherit;cursor:pointer;text-decoration:underline}
 /* typewriter: the untyped rest keeps its place so nothing jumps */
 .tw .r{visibility:hidden}
 .tw .c{display:inline-block;width:0;position:relative}
@@ -205,8 +211,10 @@ html[dir=rtl] h1{letter-spacing:0;line-height:1.25}
 .ring .node:nth-child(3){bottom:14%;left:4%;background:var(--blue);box-shadow:0 0 0 4px rgba(46,127,209,.2),0 0 18px rgba(46,127,209,.8)}
 .chip{position:absolute;padding:8px 14px;border-radius:30px;background:rgba(13,43,78,.85);border:1px solid var(--line);font-size:13px;font-weight:600;backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.3);white-space:nowrap;animation:float 6s ease-in-out infinite}
 .chip b{color:var(--green);margin-inline-end:6px}
-.c1{top:6%;left:-4%;animation-delay:-1s}.c2{top:20%;right:-8%;animation-delay:-3s}
-.c3{bottom:16%;right:-6%;animation-delay:-2s}.c4{bottom:4%;left:2%;animation-delay:-4s}
+.c1{top:6%;left:3%;animation-delay:-1s}.c2{top:7%;right:4%;animation-delay:-3s}
+.c3{top:48%;right:-5%;animation-delay:-2s}.c4{top:48%;left:-6%;animation-delay:-4s}
+.c5{bottom:5%;left:0;animation-delay:-3s}.c6{bottom:5%;right:0;animation-delay:-1s}
+.c5 b,.c6 b{color:var(--gold)}
 .scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:24px;height:38px;border:2px solid rgba(255,255,255,.25);border-radius:14px}
 .scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--green);animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
@@ -235,7 +243,7 @@ html[dir=rtl] .h2{letter-spacing:0;line-height:1.35}
 
 /* services */
 .svc{padding:110px 0 100px}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .card{position:relative;border-radius:20px;padding:30px 26px 26px;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid var(--line);overflow:hidden;transition:transform .35s,border-color .35s;display:flex;flex-direction:column;gap:14px;min-height:280px}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),rgba(63,212,122,.16),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
 .card:hover{transform:translateY(-8px);border-color:rgba(63,212,122,.45)}
@@ -252,23 +260,33 @@ html[dir=rtl] .more .ar{transform:scaleX(-1)}
 html[dir=rtl] .card:hover .more .ar,html[dir=rtl] .panel:hover .more .ar{transform:scaleX(-1) translateX(5px)}
 .svc .all{text-align:center;margin-top:36px}
 
+/* Trade finance case */
+.trade{padding:80px 0 100px;background:#101f30;scroll-margin-top:65px}
+.trade-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;gap:clamp(30px,6vw,85px)}
+.trade-copy{align-self:center}.trade .eyebrow{text-align:start}
+.trade h2{font-size:clamp(34px,4.2vw,62px);line-height:1.1;margin:14px 0 20px;letter-spacing:-.035em}
+.trade h3{margin:22px 0 4px;font-size:19px}.trade-copy>p:not(.eyebrow){color:var(--muted);font-size:17px;line-height:1.65;margin:0}.trade-copy .btn{margin-top:24px}
+.trade-media{margin:0;position:relative;min-height:330px;border-radius:22px;overflow:hidden;background:#092238}
+.trade-media img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:53% 60%}
+.film-trigger{position:absolute;inset:auto auto 24px 24px;display:flex;align-items:center;gap:12px;border-radius:40px;border:1px solid #82989f;background:#091a29ea;color:white;padding:12px 18px;cursor:pointer;font:inherit}
+.film-trigger span:first-child{color:#65e5ab}#caseFilm{background:#081522;border:1px solid #345066;border-radius:16px;width:min(920px,94vw);color:white;padding:12px}
+#caseFilm::backdrop{background:#020a12dc}#caseFilm video{display:block;width:100%;margin-top:10px}#caseFilm .btn{margin-inline-start:auto;display:block}
+@media(max-width:800px){.trade-grid{grid-template-columns:1fr}.trade-media{min-height:0;aspect-ratio:1.45}.trade{padding:55px 0}}
 /* events gallery */
 .events{padding:100px 0;background:#0A1624;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px;grid-auto-flow:dense}
-.gal button{position:relative;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#132a40}
-.gal button:nth-child(1){grid-column:span 2;grid-row:span 2}
-.gal button:nth-child(10){grid-row:span 2}
-@media (min-width:1001px){
-  .gal{grid-template-rows:repeat(4,190px)}
-  .gal button:nth-child(1){grid-area:1/1/3/3}.gal button:nth-child(2){grid-area:1/3}.gal button:nth-child(10){grid-area:1/4/3/5}
-  .gal button:nth-child(4){grid-area:2/3}.gal button:nth-child(6){grid-area:3/1/4/3}.gal button:nth-child(5){grid-area:3/3}
-  .gal button:nth-child(7){grid-area:3/4}.gal button:nth-child(8){grid-area:4/1/5/3}.gal button:nth-child(9){grid-area:4/3}.gal button:nth-child(3){grid-area:4/4}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:260px 205px;gap:14px}
+.gal a{position:relative;display:block;overflow:hidden;border-radius:16px;background:#132a40;cursor:zoom-in}
+@media(min-width:1001px){
+  .gal a:first-child{grid-column:span 6}.gal a:nth-child(2),.gal a:nth-child(3){grid-column:span 3}
+  .gal a:nth-child(4),.gal a:nth-child(5),.gal a:nth-child(6){grid-column:span 4}
 }
+@media(max-width:1000px){.gal{grid-template-rows:none}}
+.gal a:first-child .cap{font-size:clamp(17px,2vw,25px)}.gal a:nth-child(2) img{object-position:50% 55%}
 .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.92)}
-.gal button:hover img{transform:scale(1.06);filter:saturate(1.08)}
-.gal button::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,15,26,.85));opacity:.85;transition:opacity .3s}
+.gal a:hover img{transform:scale(1.06);filter:saturate(1.08)}
+.gal a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,15,26,.85));opacity:.85;transition:opacity .3s}
 .gal .cap{position:absolute;inset:auto 14px 12px 14px;z-index:1;color:#fff;font-size:13.5px;font-weight:600;text-align:start;transform:translateY(6px);opacity:.9;transition:transform .3s,opacity .3s}
-.gal button:hover .cap{transform:none;opacity:1}
+.gal a:hover .cap{transform:none;opacity:1}
 .lb{direction:ltr;position:fixed;inset:0;z-index:90;background:rgba(4,10,18,.94);display:none;align-items:center;justify-content:center;padding:60px 70px}
 .lb.open{display:flex}
 .lb figure{margin:0;max-width:1200px;width:100%;text-align:center}
@@ -375,10 +393,14 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   .cards{grid-template-columns:1fr 1fr}
   .duo .grid,.people,.cgrid{grid-template-columns:1fr}
   .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
-  .gal button:nth-child(10){grid-column:span 2}
+  .gal a:first-child,.gal a:last-child{grid-column:1/-1}
   .fgrid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:600px){
+  .emblem{width:92%}
+  .svc .all .btn{max-width:100%;white-space:normal}
+  .cgrid{grid-template-columns:minmax(0,1fr)}
+  .cgrid>*{min-width:0}.ci a{overflow-wrap:anywhere}
   .cards{grid-template-columns:1fr}
   .logo{width:230px;height:108px;padding:14px 18px}
   .logo img{max-height:64px}.logo img.tall,.logo img.wide{max-height:82px}.logo img.short{max-height:44px}
@@ -387,7 +409,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   .panel{flex-direction:column;align-items:flex-start;padding:28px}
   .person{flex-direction:column;text-align:center}
   .sub{font-size:17px}
-  .gal{grid-auto-rows:130px;gap:10px}
+  .gal{grid-auto-rows:155px;gap:10px}.gal a:first-child{grid-row:span 1}
   .gal .cap{font-size:12px;inset:auto 10px 9px 10px}
   .form-row,.bk-row{grid-template-columns:1fr}
   .lb{padding:60px 10px}
@@ -417,6 +439,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
         <div class="dd-menu">
           <a href="#services" data-en="Our practices" data-ar="مجالات عملنا">Our practices</a>
           <a href="overview.html#services" data-en="Services in detail" data-ar="الخدمات بالتفصيل">Services in detail</a>
+          <a href="#trade" data-en="Vessel tracking &amp; dual-use goods" data-ar="تتبّع السفن والسلع ذات الاستخدام المزدوج">Vessel tracking &amp; dual-use goods</a>
           <a href="overview.html#methodology" data-en="Methodology" data-ar="المنهجية">Methodology</a>
           <a href="overview.html#regulatory" data-en="Regulatory coverage" data-ar="الإطار التنظيمي">Regulatory coverage</a>
           <a href="overview.html#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a>
@@ -437,7 +460,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
         </div>
       </div>
       <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="ESG &amp; Carbon" data-ar="الاستدامة والكربون">ESG &amp; Carbon</span></button>
+        <button type="button" aria-expanded="false"><span data-en="Carbon footprint" data-ar="البصمة الكربونية">Carbon footprint</span></button>
         <div class="dd-menu">
           <a href="carbon-footprint-consulting-egypt-en.html" data-en="Carbon footprint consulting" data-ar="استشارات البصمة الكربونية (English)">Carbon footprint consulting</a>
           <a href="carbon-footprint-consulting-egypt.html" data-en="Carbon footprint consulting (AR)" data-ar="استشارات البصمة الكربونية">Carbon footprint consulting (AR)</a>
@@ -489,13 +512,13 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
           <a class="pill" href="https://academy.integrysconsult.com/academy/?utm_source=integrysconsult&amp;utm_medium=hero"><i data-en="NEW" data-ar="جديد">NEW</i><span data-en="Free compliance training with a verifiable certificate" data-ar="تدريب امتثال مجاني بشهادة موثّقة">Free compliance training with a verifiable certificate</span></a>
           <a class="pill gold" href="https://academy.integrysconsult.com/careers/?src=integrys_hero"><i data-en="JOIN" data-ar="انضم">JOIN</i><span data-en="Join our consultants network" data-ar="انضم لشبكة الاستشاريين">Join our consultants network</span></a>
         </div>
-        <h1><span class="tw" id="tw1" data-en="Where Governance" data-ar="حيث تلتقي الحوكمة">Where Governance</span><br><span class="tw grad" id="tw2" data-en="Meets Growth" data-ar="بالنمو">Meets Growth</span></h1>
-        <p class="sub"><span class="tw" id="tw3" data-en="Advisory and technology for governance, risk, compliance and financial crime — across Egypt and the GCC." data-ar="استشارات وتكنولوجيا في الحوكمة والمخاطر والالتزام ومكافحة الجرائم المالية — في مصر والخليج.">Advisory and technology for governance, risk, compliance and financial crime — across Egypt and the GCC.</span></p>
+        <div class="type-stage"><div class="type-copy"><h1><span class="tw" id="tw1" data-en="Where Governance" data-ar="حيث تلتقي الحوكمة">Where Governance</span><br><span class="tw grad" id="tw2" data-en="Meets Growth" data-ar="بالنمو">Meets Growth</span></h1>
+        <p class="sub"><span class="tw" id="tw3" data-en="Governance, financial crime, sustainability and trade advisory across Egypt and the GCC." data-ar="استشارات الحوكمة والجرائم المالية والاستدامة وتمويل التجارة في مصر والخليج.">Governance, financial crime, sustainability and trade advisory across Egypt and the GCC.</span></p></div></div>
         <div class="ctas rv d2">
           <button class="btn btn-p" type="button" onclick="openEnquiry('booking')" data-en="Book a consultation" data-ar="احجز استشارة">Book a consultation</button>
           <a class="btn btn-g" href="#services" data-en="Explore our services" data-ar="اكتشف خدماتنا">Explore our services</a>
         </div>
-        <div class="tag3 rv d3"><span data-en="Egypt" data-ar="مصر">Egypt</span><span data-en="Saudi Arabia" data-ar="السعودية">Saudi Arabia</span><span data-en="UAE" data-ar="الإمارات">UAE</span><span data-en="MENA" data-ar="الشرق الأوسط">MENA</span></div>
+        <div class="tag3 rv d3"><span data-en="Egypt" data-ar="مصر">Egypt</span><span data-en="Saudi Arabia" data-ar="السعودية">Saudi Arabia</span><span data-en="UAE" data-ar="الإمارات">UAE</span><span data-en="MENA" data-ar="الشرق الأوسط">MENA</span><button type="button" id="pauseType" aria-pressed="false" data-en="Pause typing" data-ar="إيقاف الكتابة مؤقتًا">Pause typing</button></div>
       </div>
       <div class="emblem rv d2" id="emblem" aria-hidden="true">
         <div class="ring"><span class="node"></span><span class="node"></span><span class="node"></span></div>
@@ -505,6 +528,8 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
         <span class="chip c2"><b>●</b><span data-en="Risk" data-ar="المخاطر">Risk</span></span>
         <span class="chip c3"><b>●</b><span data-en="Compliance" data-ar="الالتزام">Compliance</span></span>
         <span class="chip c4"><b>●</b><span data-en="Financial Crime" data-ar="الجرائم المالية">Financial Crime</span></span>
+        <span class="chip c5"><b>●</b><span data-en="Carbon footprint" data-ar="البصمة الكربونية">Carbon footprint</span></span>
+        <span class="chip c6"><b>●</b><span data-en="Sustainability" data-ar="الاستدامة">Sustainability</span></span>
       </div>
     </div>
     <span class="scroll" aria-hidden="true"></span>
@@ -527,7 +552,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   <section class="svc" id="services">
     <div class="wrap">
       <p class="eyebrow rv" data-en="What we do" data-ar="ماذا نقدم">What we do</p>
-      <h2 class="h2 rv d1" data-en="Four practices. One integrated team." data-ar="أربعة مجالات. فريق واحد متكامل.">Four practices. One integrated team.</h2>
+      <h2 class="h2 rv d1" data-en="Our advisory practices" data-ar="مجالاتنا الاستشارية">Our advisory practices</h2>
       <p class="lead rv d2" data-en="Pick a practice — each one opens its own page with the details." data-ar="اختر المجال، وكل مجال يفتح صفحته بالتفاصيل.">Pick a practice — each one opens its own page with the details.</p>
       <div class="cards">
         <a class="card rv" href="governance-consulting-egypt.html">
@@ -542,11 +567,23 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
           <p data-en="AML/CFT programmes, sanctions screening and KYC — built for the regulator." data-ar="برامج مكافحة غسل الأموال، فحص العقوبات، واعرف عميلك — بما يرضي الجهة الرقابية.">AML/CFT programmes, sanctions screening and KYC — built for the regulator.</p>
           <span class="more"><span data-en="Explore" data-ar="اعرف أكثر">Explore</span><span class="ar">→</span></span>
         </a>
-        <a class="card rv d2" href="carbon-footprint-consulting-egypt-en.html">
+        <a class="card rv d2" href="carbon-footprint-consulting-egypt-en.html" data-en-url="carbon-footprint-consulting-egypt-en.html" data-ar-url="carbon-footprint-consulting-egypt.html">
           <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-9 0 12-4 16-9 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg></span>
-          <h3 data-en="ESG &amp; Carbon" data-ar="الاستدامة والكربون">ESG &amp; Carbon</h3>
-          <p data-en="Carbon footprint, sustainability reporting and FRA readiness." data-ar="البصمة الكربونية، تقارير الاستدامة، والجاهزية لمتطلبات الهيئة.">Carbon footprint, sustainability reporting and FRA readiness.</p>
+          <h3 data-en="Carbon footprint" data-ar="البصمة الكربونية">Carbon footprint</h3>
+          <p data-en="Measure emissions across operations and the supply chain, and prepare a carbon inventory." data-ar="قياس انبعاثات التشغيل وسلسلة التوريد وإعداد جرد للبصمة الكربونية.">Measure emissions across operations and the supply chain, and prepare a carbon inventory.</p>
           <span class="more"><span data-en="Explore" data-ar="اعرف أكثر">Explore</span><span class="ar">→</span></span>
+        </a>
+        <a class="card rv" href="esg-consulting-egypt.html" data-en-url="esg-consulting-egypt.html" data-ar-url="esg-sustainability-consulting-egypt.html">
+          <span class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20h16M7 17v-4m5 4v-6m5 6V8M4 10c3-1 7-2 9-7"/></svg></span>
+          <h3 data-en="Sustainability &amp; ESG" data-ar="الاستدامة والحوكمة البيئية والاجتماعية">Sustainability &amp; ESG</h3>
+          <p data-en="Identify material ESG issues and turn performance data into a sustainability report." data-ar="تحديد قضايا الاستدامة الأكثر أهمية وتحويل بيانات الأداء إلى تقرير قابل للمراجعة.">Identify material ESG issues and turn performance data into a sustainability report.</p>
+          <span class="more" data-en="Explore →" data-ar="اعرف أكثر ←">Explore →</span>
+        </a>
+        <a class="card b rv" href="#trade">
+          <span class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 14l9-4 9 4-3 5H6zM7 12V6h10v6M11 6V3h2v3M2 21q2 2 5 0 2 2 5 0 2 2 5 0 3 2 5 0"/></svg></span>
+          <h3 data-en="Maritime &amp; trade risk" data-ar="مخاطر النقل البحري والتجارة">Maritime &amp; trade risk</h3>
+          <p data-en="Review vessel movements, shipment records and dual-use goods before a financing decision." data-ar="مراجعة تحركات السفن ومستندات الشحن والسلع ذات الاستخدام المزدوج قبل قرار التمويل.">Review vessel movements, shipment records and dual-use goods before a financing decision.</p>
+          <span class="more" data-en="See the case →" data-ar="شاهد الحالة ←">See the case →</span>
         </a>
         <a class="card g rv d3" href="complynex.html">
           <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><path d="m6.5 10.5 4-4M13.5 6.5l4 4M17.5 13.5l-4 4M10.5 17.5l-4-4"/></svg></span>
@@ -560,12 +597,38 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   </section>
 
   <!-- ═══════════ EVENTS ═══════════ -->
+  <section class="trade" id="trade">
+    <div class="wrap trade-grid">
+      <div class="trade-copy">
+        <p class="eyebrow" data-en="Trade finance advisory" data-ar="استشارات تمويل التجارة">Trade finance advisory</p>
+        <h2 data-en="What travels with a shipment?" data-ar="ماذا نراجع قبل تمويل شحنة؟">What travels with a shipment?</h2>
+        <p data-en="A garment factory wants to finance imported machinery. Our case study follows the shipment into the credit review." data-ar="مصنع ملابس يطلب تمويل معدات مستوردة. نعرض كيف تدخل بيانات الشحنة في مراجعة طلب التمويل.">A garment factory wants to finance imported machinery. Our case study follows the shipment into the credit review.</p>
+        <h3 data-en="Vessel tracking &amp; screening" data-ar="تتبّع السفن وفحصها">Vessel tracking &amp; screening</h3>
+        <p data-en="We help teams compare vessel identity, ownership and port calls with the shipping documents." data-ar="نساعد الفريق على مطابقة هوية السفينة وبيانات ملكيتها والموانئ التي زارتها مع مستندات الشحن.">We help teams compare vessel identity, ownership and port calls with the shipping documents.</p>
+        <h3 data-en="Dual-use goods review" data-ar="فحص السلع ذات الاستخدام المزدوج">Dual-use goods review</h3>
+        <p data-en="We review the goods description and declared end use, and document questions for the financing team." data-ar="نراجع وصف السلعة واستخدامها النهائي المعلن، ونوثّق النقاط التي تحتاج إلى استيضاح قبل قرار التمويل.">We review the goods description and declared end use, and document questions for the financing team.</p>
+        <button class="btn btn-g" type="button" onclick="openEnquiry('booking')" data-en="Discuss a shipment" data-ar="ناقش شحنتك مع الفريق">Discuss a shipment</button>
+      </div>
+      <figure class="trade-media">
+        <img src="assets/maritime-advisory.webp" alt="" width="760" height="880" loading="lazy">
+        <button class="film-trigger" id="playCase" type="button"><span aria-hidden="true">▶</span><span data-en="Watch the case excerpt · 14 sec" data-ar="شاهد المقتطف التوضيحي · ١٤ ثانية">Watch the case excerpt · 14 sec</span></button>
+      </figure>
+    </div>
+    <dialog id="caseFilm"><button class="btn btn-g" type="button" id="closeCase" data-en="Close" data-ar="إغلاق">Close</button><video controls playsinline preload="none" aria-label="Illustrated import finance case / مثال توضيحي لتمويل الاستيراد" src="assets/import-review.mp4"></video></dialog>
+  </section>
   <section class="events" id="events">
     <div class="wrap">
       <p class="eyebrow rv" data-en="Events &amp; seminars" data-ar="فعاليات وندوات">Events &amp; seminars</p>
-      <h2 class="h2 rv d1" data-en="Where you’ll find us" data-ar="من فعالياتنا">Where you’ll find us</h2>
-      <p class="lead rv d2" data-en="Forums, talks and workshops with the financial sector across Egypt." data-ar="منتديات ومحاضرات وورش عمل مع القطاع المالي في مصر.">Forums, talks and workshops with the financial sector across Egypt.</p>
-      <div class="gal" id="gal"></div>
+      <h2 class="h2 rv d1" data-en="Integrys in the field" data-ar="إنتيجريس في الميدان">Integrys in the field</h2>
+      <p class="lead rv d2" data-en="On stage and on the exhibition floor with Egypt’s finance community." data-ar="منصة المحاضرات وجناح إنتيجريس ولقاءات العاملين في قطاع التمويل المصري.">On stage and on the exhibition floor with Egypt’s finance community.</p>
+      <div class="gal" id="gal">
+        <a href="gallery/finance-stage.webp"><img src="gallery/finance-stage-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="From loan application to credit decision" data-ar="من طلب التمويل إلى قرار الائتمان">From loan application to credit decision</span></a>
+        <a href="gallery/forum-dialogue.webp"><img src="gallery/forum-dialogue-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="A conversation on the forum floor" data-ar="نقاش على هامش الملتقى">A conversation on the forum floor</span></a>
+        <a href="gallery/forum-delegation.webp"><img src="gallery/forum-delegation-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="The team at the Integrys stand" data-ar="فريق إنتيجريس في جناح الشركة">The team at the Integrys stand</span></a>
+        <a href="gallery/readiness-session.webp"><img src="gallery/readiness-session-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Presenting the Readiness initiative" data-ar="عرض مبادرة «جاهزية»">Presenting the Readiness initiative</span></a>
+        <a href="gallery/exhibition-floor.webp"><img src="gallery/exhibition-floor-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Between sessions at the exhibition" data-ar="لقاءات المعرض بين الجلسات">Between sessions at the exhibition</span></a>
+        <a href="gallery/sector-discussion.webp"><img src="gallery/sector-discussion-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Exchanging views with forum participants" data-ar="تبادل الخبرات مع المشاركين">Exchanging views with forum participants</span></a>
+      </div>
     </div>
   </section>
 
@@ -735,6 +798,7 @@ function applyLang(lang) {
     const ph = el.getAttribute(isAr ? 'data-ar-placeholder' : 'data-en-placeholder');
     if (ph) el.placeholder = ph;
   });
+  document.querySelectorAll('[data-ar-url]').forEach(link => { link.href = isAr ? link.dataset.arUrl : link.dataset.enUrl; });
   document.title = isAr
     ? 'إنتيجريس للاستشارات | الحوكمة والمخاطر والالتزام في مصر'
     : 'Integrys Consulting | إنتيجريس — Compliance & ESG Egypt';
@@ -781,6 +845,16 @@ function applyLang(lang) {
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  const film = document.getElementById('caseFilm');
+  const video = film.querySelector('video');
+  document.getElementById('playCase').addEventListener('click', () => {
+    film.showModal();
+    video.currentTime = 0;
+    video.play().catch(() => {});
+  });
+  document.getElementById('closeCase').addEventListener('click', () => film.close());
+  film.addEventListener('close', () => video.pause());
+
   // partners: repeat the set so the loop never shows a gap
   const track = document.getElementById('track');
   const set = track.innerHTML; track.innerHTML = set.repeat(2) + set.repeat(2);
@@ -822,19 +896,49 @@ function applyLang(lang) {
     el.classList.add('done');
     return true;
   }
-  async function typeAll() {
-    const token = ++run;
-    const lang = currentLang;
-    if (reduce) { lines.forEach(l => { l.textContent = l.getAttribute('data-' + lang); }); return; }
-    lines.forEach(l => { l.classList.remove('done'); l.innerHTML = `<span class="r">${l.getAttribute('data-' + lang)}</span>`; });
-    await sleep(350);
-    if (!await typeLine(lines[0], lines[0].getAttribute('data-' + lang), 62, token)) return;
-    if (!await typeLine(lines[1], lines[1].getAttribute('data-' + lang), 70, token)) return;
-    await sleep(250);
-    await typeLine(lines[2], lines[2].getAttribute('data-' + lang), 22, token);
+  const copy = document.querySelector('.type-copy');
+  const pause = document.getElementById('pauseType');
+  let paused = reduce;
+  let heroLang = currentLang;
+  for (const lang of ['en', 'ar']) {
+    const measure = document.createElement('div');
+    measure.className = 'type-measure';
+    measure.setAttribute('aria-hidden', 'true');
+    measure.lang = lang;
+    measure.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    measure.innerHTML = '<div class="type-heading"></div><p class="sub"></p>';
+    measure.firstChild.append(lines[0].dataset[lang], document.createElement('br'), lines[1].dataset[lang]);
+    measure.lastChild.textContent = lines[2].dataset[lang];
+    copy.after(measure);
   }
-  typeAll();
-  addEventListener('langchange', typeAll);
+  function displayLanguage(lang) {
+    heroLang = copy.lang = lang;
+    copy.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    lines[0].parentElement.setAttribute('aria-label', lines[0].dataset[lang] + ' ' + lines[1].dataset[lang]);
+    lines[2].parentElement.setAttribute('aria-label', lines[2].dataset[lang]);
+  }
+  async function typeAll(firstLanguage) {
+    const token = ++run;
+    let lang = firstLanguage;
+    pause.textContent = paused ? (currentLang === 'ar' ? 'تشغيل الكتابة' : 'Play typing') : pause.dataset[currentLang];
+    pause.setAttribute('aria-pressed', String(paused));
+    while (token === run) {
+      displayLanguage(lang);
+      if (paused) {
+        lines.forEach(line => { line.textContent = line.dataset[lang]; });
+        return;
+      }
+      lines.forEach(line => { line.innerHTML = '<span class="r"></span>'; line.firstChild.textContent = line.dataset[lang]; });
+      for (const [i,line] of lines.entries()) {
+        if (!await typeLine(line, line.dataset[lang], i === 2 ? 13 : 44, token)) return;
+      }
+      await sleep(3400);
+      lang = lang === 'en' ? 'ar' : 'en';
+    }
+  }
+  pause.addEventListener('click', () => { paused = !paused; typeAll(heroLang); });
+  addEventListener('langchange', () => typeAll(currentLang));
+  typeAll(currentLang);
 
   // network of nodes in the brand colours (green / blue / gold), like the circuit lines in the logo
   const cv = document.getElementById('net'), ctx = cv.getContext('2d');
@@ -872,33 +976,23 @@ function applyLang(lang) {
 
 // ══════════ EVENTS GALLERY ══════════
 (() => {
-  const P = [
-    ['Integrys team with forum guests', 'فريق إنتيجريس مع ضيوف المنتدى'],
-    ['On stage: the “Readiness” initiative for finance companies', 'على المسرح: مبادرة «جاهزية» لشركات التمويل'],
-    ['At the Integrys booth', 'في جناح إنتيجريس'],
-    ['ComplyNex: from loan request to decision', 'ComplyNex: من طلب التمويل إلى القرار'],
-    ['Talk: corporate governance and carbon footprint', 'محاضرة: حوكمة الشركات والبصمة الكربونية'],
-    ['With the federation’s leadership', 'مع قيادات الاتحاد'],
-    ['Conversations at the booth', 'حوارات في الجناح'],
-    ['Discussing digital transformation in financing', 'نقاش حول التحول الرقمي في التمويل'],
-    ['Meeting sector leaders', 'لقاءات مع قيادات القطاع'],
-    ['Forum floor', 'من أجواء المنتدى']
-  ];
   const gal = document.getElementById('gal'), lb = document.getElementById('lb');
+  const photos = [...gal.querySelectorAll('a')];
   const img = document.getElementById('lbImg'), cap = document.getElementById('lbCap');
-  const n = i => String(i + 1).padStart(2, '0');
-  const L = () => currentLang === 'ar' ? 1 : 0;
-  gal.innerHTML = P.map((p, i) => `<button type="button" class="rv${i % 4 ? ' d' + (i % 4) : ''}" data-i="${i}"><img src="gallery/event-${n(i)}-sm.webp" alt="${p[0]}" loading="lazy" decoding="async"><span class="cap">${p[0]}</span></button>`).join('');
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .1});
-  gal.querySelectorAll('.rv').forEach(el => io.observe(el));
-  addEventListener('langchange', () => gal.querySelectorAll('button').forEach(b => {
-    const p = P[b.dataset.i]; b.querySelector('.cap').textContent = p[L()]; b.querySelector('img').alt = p[L()];
-  }));
   let cur = 0, last = null;
-  const show = i => { cur = (i + P.length) % P.length; img.src = `gallery/event-${n(cur)}.webp`; img.alt = P[cur][L()]; cap.textContent = P[cur][L()]; };
+  const show = i => {
+    cur = (i + photos.length) % photos.length;
+    img.src = photos[cur].href;
+    img.alt = cap.textContent = photos[cur].querySelector('.cap').textContent;
+  };
   const open = i => { last = document.activeElement; show(i); lb.classList.add('open'); document.body.classList.add('lock'); lb.querySelector('.x').focus(); };
   const close = () => { lb.classList.remove('open'); document.body.classList.remove('lock'); if (last) last.focus(); };
-  gal.addEventListener('click', e => { const b = e.target.closest('button'); if (b) open(+b.dataset.i); });
+  gal.addEventListener('click', e => {
+    const photo = e.target.closest('a');
+    if (!photo || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    open(photos.indexOf(photo));
+  });
   lb.querySelector('.x').onclick = close;
   lb.querySelector('.pv').onclick = () => show(cur - 1);
   lb.querySelector('.nx').onclick = () => show(cur + 1);
