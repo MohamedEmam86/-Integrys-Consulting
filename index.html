@@ -141,6 +141,10 @@ img{max-width:100%}
   opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility .2s}
 .dd.open .dd-menu{opacity:1;visibility:visible;transform:none}
 .dd-menu a{display:block;padding:9px 12px;border-radius:8px;font-size:13.5px;color:#CFDCE8}
+html[lang="en"] [data-nav-language="ar"],
+html[lang="ar"] [data-nav-language="en"]{display:none}
+.dd:last-child .dd-menu{inset-inline-start:auto;inset-inline-end:0}
+.dd-menu{max-height:calc(100vh - 90px);overflow-y:auto}
 .dd-menu a:hover{background:rgba(63,212,122,.1);color:#fff}
 .lang{border:1px solid rgba(63,212,122,.45);border-radius:20px;padding:7px 14px;font-size:13px;background:none;color:var(--ink);cursor:pointer;font-family:var(--font-ar);white-space:nowrap}
 .lang:hover{background:rgba(63,212,122,.1)}
@@ -385,7 +389,9 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
 .no-js .rv{opacity:1;transform:none}
 
 @media (max-width:1180px){
-  .links,.nav .lang,.nav .btn{display:none}.burger{display:block}
+  .links,.nav .btn{display:none}
+  .nav .lang{margin-inline-start:auto}
+  .nav .burger{display:block;margin-inline-start:0}
 }
 @media (max-width:1000px){
   .hero .wrap{grid-template-columns:1fr}
@@ -422,6 +428,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
 }
 </style>
 
+  <link rel="stylesheet" href="assets/whatsapp.css">
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js')</script>
@@ -435,65 +442,74 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
     </a>
     <nav class="links" aria-label="Main">
       <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="What we do" data-ar="ماذا نقدم">What we do</span></button>
+        <button type="button" aria-expanded="false"><span data-en="Compliance" data-ar="الالتزام">Compliance</span></button>
         <div class="dd-menu">
-          <a href="#services" data-en="Our practices" data-ar="مجالات عملنا">Our practices</a>
-          <a href="overview.html#services" data-en="Services in detail" data-ar="الخدمات بالتفصيل">Services in detail</a>
-          <a href="#trade" data-en="Vessel tracking &amp; dual-use goods" data-ar="تتبّع السفن والسلع ذات الاستخدام المزدوج">Vessel tracking &amp; dual-use goods</a>
-          <a href="overview.html#methodology" data-en="Methodology" data-ar="المنهجية">Methodology</a>
-          <a href="overview.html#regulatory" data-en="Regulatory coverage" data-ar="الإطار التنظيمي">Regulatory coverage</a>
+          <a href="compliance-consulting-services-egypt.html" data-nav-language="en" lang="en">Regulatory compliance advisory</a>
+          <a href="compliance-consulting-egypt.html" data-nav-language="ar" lang="ar">استشارات الالتزام الرقابي</a>
+          <a href="aml-consulting-egypt.html" data-en="AML/CFT advisory (Arabic)" data-ar="استشارات مكافحة غسل الأموال">AML/CFT advisory (Arabic)</a>
+          <a href="sanctions-screening-consulting-egypt.html" data-en="Sanctions screening advisory (Arabic)" data-ar="استشارات فحص العقوبات">Sanctions screening advisory (Arabic)</a>
+          <a href="governance-consulting-egypt.html" data-en="Corporate governance (Arabic)" data-ar="حوكمة الشركات">Corporate governance (Arabic)</a>
+          <a href="risk-management-consulting-egypt.html" data-en="Enterprise risk management (Arabic)" data-ar="إدارة المخاطر">Enterprise risk management (Arabic)</a>
+          <a href="overview.html#regulatory" data-en="Regulatory coverage" data-ar="الجهات الرقابية">Regulatory coverage</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false"><span data-en="ComplyNex" data-ar="كومبلاينيكس">ComplyNex</span></button>
+        <div class="dd-menu">
+          <a href="arabic-name-screening.html" data-en="Arabic name screening (Arabic)" data-ar="فحص الأسماء العربية">Arabic name screening (Arabic)</a>
+          <a href="complynex.html" data-en="Explore the platform" data-ar="تعرّف على المنصة">Explore the platform</a>
+          <a href="sanctions-screening-software-egypt-en.html" data-nav-language="en" lang="en">Sanctions screening software</a>
+          <a href="sanctions-screening-software-egypt.html" data-nav-language="ar" lang="ar">نظام فحص العقوبات</a>
+          <a href="compliance-management-system-egypt.html" data-en="Compliance management system (Arabic)" data-ar="نظام إدارة الالتزام">Compliance management system (Arabic)</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false"><span data-en="Carbon &amp; sustainability" data-ar="الكربون والاستدامة">Carbon &amp; sustainability</span></button>
+        <div class="dd-menu">
+          <a href="carbon-footprint-consulting-egypt-en.html" data-nav-language="en" lang="en">Carbon footprint assessment</a>
+          <a href="carbon-footprint-consulting-egypt.html" data-nav-language="ar" lang="ar">قياس البصمة الكربونية</a>
+          <a href="esg-consulting-egypt.html" data-nav-language="en" lang="en">Sustainability &amp; ESG consulting</a>
+          <a href="esg-sustainability-consulting-egypt.html" data-nav-language="ar" lang="ar">استشارات وتقارير الاستدامة</a>
+          <a href="carbon-footprint-software-egypt.html" data-en="Carbon accounting software (Arabic)" data-ar="نظام حساب الانبعاثات">Carbon accounting software (Arabic)</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false"><span data-en="Trade &amp; finance" data-ar="التجارة والتمويل">Trade &amp; finance</span></button>
+        <div class="dd-menu">
+          <a href="#trade" data-en="Trade finance services" data-ar="خدمات تمويل التجارة">Trade finance services</a>
+          <a href="vessel-tracking-screening-egypt-en.html" data-nav-language="en" lang="en">Vessel tracking and screening</a>
+          <a href="vessel-tracking-screening-egypt.html" data-nav-language="ar" lang="ar">تتبّع السفن وفحصها</a>
+          <a href="dual-use-goods-screening-egypt-en.html" data-nav-language="en" lang="en">Dual-use goods screening</a>
+          <a href="dual-use-goods-screening-egypt.html" data-nav-language="ar" lang="ar">فحص السلع ذات الاستخدام المزدوج</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false"><span data-en="Knowledge &amp; training" data-ar="المعرفة والتدريب">Knowledge &amp; training</span></button>
+        <div class="dd-menu">
+          <a href="insights.html" data-en="Insights and articles" data-ar="الرؤى والمقالات">Insights and articles</a>
+          <a href="https://academy.integrysconsult.com/academy/?utm_source=integrysconsult&amp;utm_medium=nav" data-en="Integrys Academy" data-ar="أكاديمية إنتيجريس">Integrys Academy</a>
+          <a href="aml-egypt-guide.html" data-en="AML in Egypt" data-ar="دليل مكافحة غسل الأموال في مصر (بالإنجليزية)">AML in Egypt</a>
+          <a href="aml-law-egypt-guide.html" data-en="Egyptian AML law (Arabic)" data-ar="دليل قانون مكافحة غسل الأموال">Egyptian AML law (Arabic)</a>
+          <a href="sanctions-lists-guide.html" data-en="Sanctions lists guide (Arabic)" data-ar="دليل قوائم العقوبات">Sanctions lists guide (Arabic)</a>
+          <a href="how-to-choose-compliance-consulting-firm-egypt.html" data-en="Choosing a compliance firm (Arabic)" data-ar="كيف تختار شركة استشارات الالتزام">Choosing a compliance firm (Arabic)</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button type="button" aria-expanded="false"><span data-en="About Integrys" data-ar="عن إنتيجريس">About Integrys</span></button>
+        <div class="dd-menu">
+          <a href="about-integrys-en.html" data-nav-language="en" lang="en">About the firm</a>
+          <a href="about-integrys.html" data-nav-language="ar" lang="ar">عن الشركة</a>
+          <a href="#leadership" data-en="Leadership" data-ar="الفريق">Leadership</a>
+          <a href="#events" data-en="Events and seminars" data-ar="الفعاليات والندوات">Events and seminars</a>
+          <a href="https://academy.integrysconsult.com/careers/?src=integrys_nav" data-en="Careers" data-ar="فرص العمل">Careers</a>
+          <a href="#contact" data-en="Contact us" data-ar="تواصل معنا">Contact us</a>
+          <a href="overview.html#engagements" data-en="Engagements" data-ar="المشروعات والمشاركات">Engagements</a>
+          <a href="#services" data-en="Practice areas" data-ar="مجالات عملنا">Practice areas</a>
+          <a href="overview.html#services" data-en="Services in detail" data-ar="تفاصيل الخدمات">Services in detail</a>
+          <a href="overview.html#methodology" data-en="Our methodology" data-ar="منهجية العمل">Our methodology</a>
           <a href="overview.html#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a>
         </div>
       </div>
-      <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="Compliance" data-ar="الالتزام">Compliance</span></button>
-        <div class="dd-menu">
-          <a href="compliance-consulting-egypt.html" data-en="Regulatory compliance advisory (AR)" data-ar="استشارات الالتزام الرقابي">Regulatory compliance advisory (AR)</a>
-          <a href="compliance-consulting-services-egypt.html" data-en="Compliance consulting in Egypt" data-ar="استشارات الالتزام (English)">Compliance consulting in Egypt</a>
-          <a href="aml-consulting-egypt.html" data-en="AML/CFT advisory (AR)" data-ar="استشارات مكافحة غسل الأموال">AML/CFT advisory (AR)</a>
-          <a href="sanctions-screening-consulting-egypt.html" data-en="Sanctions screening advisory (AR)" data-ar="استشارات فحص العقوبات">Sanctions screening advisory (AR)</a>
-          <a href="governance-consulting-egypt.html" data-en="Corporate governance (AR)" data-ar="استشارات حوكمة الشركات">Corporate governance (AR)</a>
-          <a href="risk-management-consulting-egypt.html" data-en="Enterprise risk management (AR)" data-ar="استشارات إدارة المخاطر">Enterprise risk management (AR)</a>
-          <a href="aml-egypt-guide.html" data-en="Guide: AML in Egypt" data-ar="دليل: مكافحة غسل الأموال (English)">Guide: AML in Egypt</a>
-          <a href="aml-law-egypt-guide.html" data-en="Guide: AML law (AR)" data-ar="دليل قانون مكافحة غسل الأموال">Guide: AML law (AR)</a>
-          <a href="sanctions-lists-guide.html" data-en="Guide: sanctions lists (AR)" data-ar="دليل قوائم العقوبات">Guide: sanctions lists (AR)</a>
-        </div>
-      </div>
-      <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="Carbon footprint" data-ar="البصمة الكربونية">Carbon footprint</span></button>
-        <div class="dd-menu">
-          <a href="carbon-footprint-consulting-egypt-en.html" data-en="Carbon footprint consulting" data-ar="استشارات البصمة الكربونية (English)">Carbon footprint consulting</a>
-          <a href="carbon-footprint-consulting-egypt.html" data-en="Carbon footprint consulting (AR)" data-ar="استشارات البصمة الكربونية">Carbon footprint consulting (AR)</a>
-          <a href="esg-consulting-egypt.html" data-en="ESG &amp; sustainability consulting" data-ar="استشارات الاستدامة وESG (English)">ESG &amp; sustainability consulting</a>
-          <a href="esg-sustainability-consulting-egypt.html" data-en="ESG &amp; sustainability consulting (AR)" data-ar="استشارات الاستدامة وESG">ESG &amp; sustainability consulting (AR)</a>
-          <a href="carbon-footprint-software-egypt.html" data-en="Carbon footprint software (AR)" data-ar="نظام حساب البصمة الكربونية">Carbon footprint software (AR)</a>
-        </div>
-      </div>
-      <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="Solutions" data-ar="الأنظمة">Solutions</span></button>
-        <div class="dd-menu">
-          <a href="complynex.html" data-en="ComplyNex platform" data-ar="منصة كومبلاينيكس">ComplyNex platform</a>
-          <a href="compliance-management-system-egypt.html" data-en="Compliance management system (AR)" data-ar="نظام إدارة الالتزام">Compliance management system (AR)</a>
-          <a href="sanctions-screening-software-egypt-en.html" data-en="Sanctions screening software" data-ar="نظام فحص العقوبات (English)">Sanctions screening software</a>
-          <a href="sanctions-screening-software-egypt.html" data-en="Sanctions screening system (AR)" data-ar="نظام فحص العقوبات">Sanctions screening system (AR)</a>
-          <a href="arabic-name-screening.html" data-en="Arabic name screening (AR)" data-ar="فحص الأسماء العربية">Arabic name screening (AR)</a>
-        </div>
-      </div>
-      <div class="dd">
-        <button type="button" aria-expanded="false"><span data-en="About us" data-ar="من نحن">About us</span></button>
-        <div class="dd-menu">
-          <a href="about-integrys-en.html" data-en="About Integrys" data-ar="من هي إنتيجريس">About Integrys</a>
-          <a href="#leadership" data-en="Leadership" data-ar="القيادة">Leadership</a>
-          <a href="#events" data-en="Events &amp; seminars" data-ar="فعاليات وندوات">Events &amp; seminars</a>
-          <a href="overview.html#engagements" data-en="Engagements" data-ar="المشاركات">Engagements</a>
-          <a href="how-to-choose-compliance-consulting-firm-egypt.html" data-en="How to choose a compliance firm (AR)" data-ar="كيف تختار شركة استشارات الالتزام">How to choose a compliance firm (AR)</a>
-          <a href="https://academy.integrysconsult.com/careers/?src=integrys_nav" data-en="Join us" data-ar="انضم لنا">Join us</a>
-          <a href="https://academy.integrysconsult.com/academy/?utm_source=integrysconsult&amp;utm_medium=nav" data-en="Academy" data-ar="الأكاديمية">Academy</a>
-        </div>
-      </div>
-      <a href="insights.html" data-en="Insights" data-ar="رؤى">Insights</a>
-      <a href="complynex.html" class="hl" data-en="ComplyNex" data-ar="كومبلاي‑نكس">ComplyNex</a>
-      <a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
     </nav>
     <button class="lang" type="button" onclick="toggleLang()"><span class="langLabel">العربية</span></button>
     <button class="btn btn-p btn-sm" type="button" onclick="openEnquiry('booking')" data-en="Get started" data-ar="ابدأ الآن">Get started</button>
@@ -832,7 +848,7 @@ function applyLang(lang) {
       html += `<details><summary>${t}</summary>${[...n.querySelectorAll('.dd-menu a')].map(a => a.outerHTML).join('')}</details>`;
     } else html += n.outerHTML;
   });
-  html += `<div class="row"><button class="lang" type="button" onclick="toggleLang()"><span class="langLabel">العربية</span></button>
+  html += `<div class="row">
     <button class="btn btn-p btn-sm" type="button" onclick="closeMenu();openEnquiry('booking')" data-en="Get started" data-ar="ابدأ الآن">Get started</button></div>`;
   mm.innerHTML = html;
   window.closeMenu = () => { mm.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); burger.textContent = '☰'; document.body.classList.remove('lock'); };
@@ -1259,5 +1275,9 @@ async function sendForm(formData) {
   }
 }
 </script>
+<a class="integrys-whatsapp" href="https://wa.me/201097988812" target="_blank" rel="noopener noreferrer">
+  <img src="assets/whatsapp-chat.svg" width="24" height="24" alt="">
+  <span class="wa-en" lang="en">Chat on WhatsApp</span><span class="wa-ar" lang="ar">راسلنا على واتساب</span>
+</a>
 </body>
 </html>
