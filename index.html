@@ -267,7 +267,8 @@ html[dir=rtl] .card:hover .more .ar,html[dir=rtl] .panel:hover .more .ar{transfo
   .gal a:nth-child(4),.gal a:nth-child(5),.gal a:nth-child(6){grid-column:span 4}.gal a:nth-child(7),.gal a:nth-child(8){grid-column:span 6}
 }
 @media(max-width:1000px){.gal{grid-template-rows:none}}
-.gal a:first-child .cap{font-size:clamp(17px,2vw,25px)}.gal a:nth-child(2) img{object-position:50% 55%}
+.gal a:first-child .cap{font-size:clamp(15px,1.45vw,19px);max-width:88%}
+.gal a:first-child img{object-position:50% 72%}.gal a:nth-child(2) img{object-position:50% 55%}
 .gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s;filter:saturate(.92)}
 .gal a:hover img{transform:scale(1.06);filter:saturate(1.08)}
 .gal a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,15,26,.85));opacity:.85;transition:opacity .3s}
@@ -395,6 +396,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   .sub{font-size:17px}
   .gal{grid-auto-rows:155px;gap:10px}.gal a:first-child{grid-row:span 1}
   .gal .cap{font-size:12px;inset:auto 10px 9px 10px}
+.gal a:first-child{grid-row:span 2}.gal a:first-child .cap{font-size:12.5px;max-width:none}
   .form-row,.bk-row{grid-template-columns:1fr}
   .lb{padding:60px 10px}
   .lb .pv,.lb .nx{top:auto;bottom:18px;transform:none}
@@ -620,8 +622,8 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
       <h2 class="h2 rv d1" data-en="Integrys in the field" data-ar="إنتيجريس في الميدان">Integrys in the field</h2>
       <p class="lead rv d2" data-en="On stage and on the exhibition floor with Egypt’s finance community." data-ar="منصة المحاضرات وجناح إنتيجريس ولقاءات العاملين في قطاع التمويل المصري.">On stage and on the exhibition floor with Egypt’s finance community.</p>
       <div class="gal" id="gal">
+        <a href="gallery/forum-delegation.webp"><img src="gallery/forum-delegation-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Meeting Dr. Hala Abou El-Saad, Chair of the Egyptian Federation for MSME Finance, Dr. Ali Saad, the Federation&#39;s Executive Director, and leaders of the Federation and the Financial Regulatory Authority (FRA)" data-ar="لقاء مع د. هالة أبو السعد رئيس مجلس إدارة الاتحاد المصري لتمويل المشروعات، ود. علي سعد المدير التنفيذي للاتحاد، وعدد من قيادات الاتحاد والهيئة العامة للرقابة المالية">Meeting Dr. Hala Abou El-Saad, Chair of the Egyptian Federation for MSME Finance, Dr. Ali Saad, the Federation&#39;s Executive Director, and leaders of the Federation and the Financial Regulatory Authority (FRA)</span></a>
         <a href="gallery/forum-team.webp"><img src="gallery/forum-team-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="The Integrys team at the MSMEF Digitalization &amp; AI Forum" data-ar="فريق إنتيجريس في ملتقى الرقمنة والذكاء الاصطناعي للاتحاد المصري لتمويل المشروعات">The Integrys team at the MSMEF Digitalization &amp; AI Forum</span></a>
-        <a href="gallery/forum-delegation.webp"><img src="gallery/forum-delegation-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Meeting Dr. Hala Abou El-Saad, Chair of the Egyptian Federation for MSME Finance, Dr. Ali Saad, the Federation&#39;s Executive Director, and Federation leaders" data-ar="لقاء مع د. هالة أبو السعد رئيس مجلس إدارة الاتحاد المصري لتمويل المشروعات، ود. علي سعد المدير التنفيذي للاتحاد، وعدد من قيادات الاتحاد">Meeting Dr. Hala Abou El-Saad, Chair of the Egyptian Federation for MSME Finance, Dr. Ali Saad, the Federation&#39;s Executive Director, and Federation leaders</span></a>
         <a href="gallery/forum-hala-dialogue.webp"><img src="gallery/forum-hala-dialogue-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="With Dr. Hala Abou El-Saad on digital finance" data-ar="حوار مع د. هالة أبو السعد حول التحول الرقمي في التمويل">With Dr. Hala Abou El-Saad on digital finance</span></a>
         <a href="gallery/finance-stage.webp"><img src="gallery/finance-stage-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="ComplyNex: from loan application to credit decision" data-ar="ComplyNex: من طلب التمويل إلى قرار الائتمان">ComplyNex: from loan application to credit decision</span></a>
         <a href="gallery/readiness-session.webp"><img src="gallery/readiness-session-preview.webp" loading="lazy" decoding="async" alt=""><span class="cap" data-en="Launching «Readiness» with MSMEF for the National Risk Assessment" data-ar="إطلاق مبادرة «جاهزية» مع الاتحاد استعدادًا للتقييم الوطني للمخاطر">Launching «Readiness» with MSMEF for the National Risk Assessment</span></a>
