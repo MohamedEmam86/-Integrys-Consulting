@@ -296,10 +296,10 @@ html[dir=rtl] .card:hover .more .ar,html[dir=rtl] .panel:hover .more .ar{transfo
 
 /* leadership */
 .lead-s{padding:0 0 110px}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:0 auto}
-.person{display:flex;flex-direction:column;text-align:center;gap:22px;align-items:center;padding:26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));transition:transform .35s,border-color .35s}
+.people{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;max-width:980px;margin:0 auto}
+.person{display:flex;flex-direction:row;text-align:start;gap:clamp(22px,4vw,48px);align-items:center;padding:26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));transition:transform .35s,border-color .35s}
 .person:hover{transform:translateY(-6px);border-color:rgba(63,212,122,.4)}
-.person img{display:block;width:100%;max-width:320px;aspect-ratio:1;height:auto;object-fit:cover;object-position:center 22%;border-radius:20px}
+.person img{display:block;flex-shrink:0;width:min(38%,320px);max-width:100%;aspect-ratio:1;height:auto;object-fit:cover;object-position:center 22%;border-radius:20px}
 .person small{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.6px;text-transform:uppercase}
 html[dir=rtl] .person small{letter-spacing:0;font-size:13px}
 .person h3{margin:6px 0 4px;font-size:21px}
@@ -389,7 +389,8 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
   .logo{width:230px;height:108px;padding:14px 18px}
   .logo img{max-height:64px}.logo img.tall,.logo img.wide{max-height:82px}.logo img.short{max-height:44px}
   .panel{flex-direction:column;align-items:flex-start;padding:28px}
-  .person{flex-direction:column;text-align:center}
+  .person{flex-direction:column;text-align:start;align-items:stretch}
+  .person img{width:100%;max-width:320px;align-self:center}
   .sub{font-size:17px}
   .gal{grid-auto-rows:155px;gap:10px}.gal a:first-child{grid-row:span 1}
   .gal .cap{font-size:12px;inset:auto 10px 9px 10px}
@@ -660,7 +661,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
           <img src="team/hussein.jpg" alt="Hussein El Gaafary, Founder &amp; Principal Consultant, Integrys Consulting" width="800" height="800" loading="lazy">
           <div><small data-en="Founder" data-ar="المؤسس">Founder</small>
           <h3 data-en="Hussein El Gaafary" data-ar="حسين الجعفري">Hussein El Gaafary</h3>
-          <p data-en="Principal Consultant — governance, enterprise risk, ESG &amp; carbon" data-ar="الاستشاري الرئيسي — الحوكمة، مخاطر المؤسسات، الاستدامة والكربون">Principal Consultant — governance, enterprise risk, ESG &amp; carbon</p>
+          <p data-en="Hussein founded Integrys Consulting and serves as its principal consultant. For more than ten years, he has advised banks, financial services firms and multinational companies across the Middle East and North Africa. His work covers governance, enterprise risk management and financial crime compliance, with a focus on regulatory requirements in Egypt, Saudi Arabia and the UAE. He also advises on sustainability, carbon accounting and AI governance." data-ar="أسّس حسين الجعفري إنتيجريس للاستشارات ويقود عملها الاستشاري. وعلى مدى أكثر من عشر سنوات، قدّم المشورة لبنوك وشركات خدمات مالية وشركات متعددة الجنسيات في الشرق الأوسط وشمال أفريقيا. يركّز عمله على الحوكمة وإدارة المخاطر المؤسسية والامتثال لمتطلبات مكافحة الجرائم المالية، مع خبرة في الأطر الرقابية في مصر والسعودية والإمارات. وتشمل مجالاته الاستشارية أيضًا الاستدامة ومحاسبة الكربون وحوكمة الذكاء الاصطناعي.">Hussein founded Integrys Consulting and serves as its principal consultant. For more than ten years, he has advised banks, financial services firms and multinational companies across the Middle East and North Africa. His work covers governance, enterprise risk management and financial crime compliance, with a focus on regulatory requirements in Egypt, Saudi Arabia and the UAE. He also advises on sustainability, carbon accounting and AI governance.</p>
           <a href="https://www.linkedin.com/in/hussein-el-gaafary-021783124" target="_blank" rel="noopener" data-en="Connect on LinkedIn →" data-ar="تواصل عبر لينكد إن ←">Connect on LinkedIn →</a></div>
         </div>
         <div class="person rv d1">
