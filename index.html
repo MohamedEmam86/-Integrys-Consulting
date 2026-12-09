@@ -62,10 +62,8 @@
       ],
       "knowsLanguage": ["en", "ar"],
       "knowsAbout": ["Regulatory compliance", "Anti-money laundering (AML/CFT)", "Sanctions screening", "Arabic name matching", "KYC and KYB", "Transaction monitoring", "Central Bank of Egypt regulations", "Financial Regulatory Authority (FRA) regulations", "Corporate governance", "Enterprise risk management", "ESG and carbon footprint"],
-      "founder": [
-        { "@type": "Person", "name": "Hussein El Gaafary", "alternateName": "حسين الجعفري", "jobTitle": "Co-founder", "sameAs": "https://www.linkedin.com/in/hussein-el-gaafary-021783124" },
-        { "@type": "Person", "name": "Mohamed Emam", "alternateName": "محمد إمام", "jobTitle": "Co-founder", "sameAs": "https://www.linkedin.com/in/mohamed-emam-ica-crco-168b03124/" }
-      ],
+      "founder": { "@type": "Person", "name": "Hussein El Gaafary", "alternateName": "حسين الجعفري", "jobTitle": "Founder", "sameAs": "https://www.linkedin.com/in/hussein-el-gaafary-021783124" },
+      "member": { "@type": "Person", "name": "Mohamed Emam", "alternateName": "محمد إمام", "jobTitle": "Technology Partner", "sameAs": "https://www.linkedin.com/in/mohamed-emam-ica-crco-168b03124/" },
       "owns": { "@id": "https://integrysconsult.com/complynex.html#software" },
       "sameAs": ["https://www.linkedin.com/company/integrys-consulting", "https://www.linkedin.com/in/hussein-el-gaafary-021783124", "https://www.linkedin.com/in/mohamed-emam-ica-crco-168b03124/"],
       "hasOfferCatalog": {
@@ -299,9 +297,9 @@ html[dir=rtl] .card:hover .more .ar,html[dir=rtl] .panel:hover .more .ar{transfo
 /* leadership */
 .lead-s{padding:0 0 110px}
 .people{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:0 auto}
-.person{display:flex;gap:22px;align-items:center;padding:26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));transition:transform .35s,border-color .35s}
+.person{display:flex;flex-direction:column;text-align:center;gap:22px;align-items:center;padding:26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));transition:transform .35s,border-color .35s}
 .person:hover{transform:translateY(-6px);border-color:rgba(63,212,122,.4)}
-.person img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid rgba(63,212,122,.45);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.person img{display:block;width:100%;max-width:320px;aspect-ratio:1;height:auto;object-fit:cover;object-position:center 22%;border-radius:20px}
 .person small{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.6px;text-transform:uppercase}
 html[dir=rtl] .person small{letter-spacing:0;font-size:13px}
 .person h3{margin:6px 0 4px;font-size:21px}
@@ -659,15 +657,15 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
       <p class="lead rv d2" data-en="Deep regional experience in highly regulated markets." data-ar="خبرة إقليمية عميقة في الأسواق الخاضعة للتنظيم.">Deep regional experience in highly regulated markets.</p>
       <div class="people">
         <div class="person rv">
-          <img src="team/hussein.jpg" alt="Hussein El Gaafary, Co-founder &amp; Principal Consultant, Integrys Consulting" width="104" height="104" loading="lazy">
-          <div><small data-en="Co-founder" data-ar="شريك مؤسس">Co-founder</small>
+          <img src="team/hussein.jpg" alt="Hussein El Gaafary, Founder &amp; Principal Consultant, Integrys Consulting" width="800" height="800" loading="lazy">
+          <div><small data-en="Founder" data-ar="المؤسس">Founder</small>
           <h3 data-en="Hussein El Gaafary" data-ar="حسين الجعفري">Hussein El Gaafary</h3>
           <p data-en="Principal Consultant — governance, enterprise risk, ESG &amp; carbon" data-ar="الاستشاري الرئيسي — الحوكمة، مخاطر المؤسسات، الاستدامة والكربون">Principal Consultant — governance, enterprise risk, ESG &amp; carbon</p>
           <a href="https://www.linkedin.com/in/hussein-el-gaafary-021783124" target="_blank" rel="noopener" data-en="Connect on LinkedIn →" data-ar="تواصل عبر لينكد إن ←">Connect on LinkedIn →</a></div>
         </div>
         <div class="person rv d1">
-          <img src="team/emam.jpg" alt="Mohamed Emam, Co-founder, Integrys Consulting and architect of ComplyNex" width="104" height="104" loading="lazy">
-          <div><small data-en="Co-founder" data-ar="شريك مؤسس">Co-founder</small>
+          <img src="team/emam.jpg" alt="Mohamed Emam, Technology Partner, Integrys Consulting and architect of ComplyNex" width="800" height="800" loading="lazy">
+          <div><small data-en="Technology Partner" data-ar="الشريك التكنولوجي">Technology Partner</small>
           <h3 data-en="Mohamed Emam" data-ar="محمد إمام">Mohamed Emam</h3>
           <p data-en="Compliance technology &amp; financial crime — architect of ComplyNex" data-ar="تكنولوجيا الامتثال والجرائم المالية — مصمم منصة ComplyNex">Compliance technology &amp; financial crime — architect of ComplyNex</p>
           <a href="https://www.linkedin.com/in/mohamed-emam-ica-crco-168b03124/" target="_blank" rel="noopener" data-en="Connect on LinkedIn →" data-ar="تواصل عبر لينكد إن ←">Connect on LinkedIn →</a></div>
@@ -681,7 +679,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
     <div class="wrap">
       <p class="eyebrow rv" data-en="Get in touch" data-ar="تواصل معنا">Get in touch</p>
       <h2 class="h2 rv d1" data-en="Let’s talk about your next step" data-ar="خلّينا نتكلم عن خطوتك الجاية">Let’s talk about your next step</h2>
-      <p class="lead rv d2" data-en="A free 30-minute discovery call with one of our co-founders. We respond within one business day." data-ar="مكالمة تعارف مجانية لمدة 30 دقيقة مع أحد الشركاء المؤسسين. نرد خلال يوم عمل واحد.">A free 30-minute discovery call with one of our co-founders. We respond within one business day.</p>
+      <p class="lead rv d2" data-en="A free 30-minute discovery call with our team. We respond within one business day." data-ar="مكالمة تعارف مجانية لمدة 30 دقيقة مع فريق إنتيجريس. نرد خلال يوم عمل واحد.">A free 30-minute discovery call with our team. We respond within one business day.</p>
       <div class="cgrid">
         <div class="cinfo rv">
           <div class="ci"><span class="ic">✉</span><div><div class="k" data-en="Email" data-ar="البريد الإلكتروني">Email</div><div class="v"><a href="mailto:info@integrysconsult.com">info@integrysconsult.com</a><br><a href="mailto:proposals@integrysconsult.com">proposals@integrysconsult.com</a></div></div></div>

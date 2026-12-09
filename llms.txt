@@ -3,7 +3,8 @@
 > Integrys Consulting is an Egyptian advisory firm based in Cairo, specialised in regulatory compliance, anti-money laundering (AML/CFT), sanctions screening, KYC/KYB, governance, risk and ESG for banks, finance companies and payment service providers regulated by the Central Bank of Egypt (CBE) and the Financial Regulatory Authority (FRA). Integrys also advises on ESG, sustainability reporting and carbon footprint, and develops ComplyNex (كومبلاينيكس), an Egyptian sanctions screening and compliance platform with Arabic-native name matching.
 
 Contact: info@integrysconsult.com · Cairo, Egypt · LinkedIn: https://www.linkedin.com/company/integrys-consulting
-Co-founders: Hussein El Gaafary (حسين الجعفري) and Mohamed Emam (محمد إمام)
+Founder: Hussein El Gaafary (حسين الجعفري)
+Technology Partner: Mohamed Emam (محمد إمام)
 
 ## About
 - [About Integrys Consulting (English)](https://integrysconsult.com/about-integrys-en.html)
