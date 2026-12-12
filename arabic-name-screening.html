@@ -96,6 +96,7 @@
   }
   </script>
   <link rel="stylesheet" href="assets/whatsapp.css">
+  <link rel="stylesheet" href="assets/practice-tools.css">
 </head>
 <body>
   <nav class="service-nav" aria-label="روابط الموقع"><div class="wrap-n">
@@ -129,6 +130,31 @@
       <p>اكتشف النظام الثاني تطابقًا إضافيًا مقابل مراجعة ثماني حالات إضافية لأشخاص مختلفين. قبل اتخاذ القرار، افحص التهجئة التي فاتت النظام الأول، وقِس وقت مراجعة الحالات الإضافية على النظام الثاني. هذه أرقام افتراضية لشرح الحساب، ولا تمثّل نتائج اختبار كومبلاينيكس أو أي منتج تجاري.</p>
       <p>للتعرّف على البيانات المستخدمة في مراجعة تنبيه حقيقي من قوائم OFAC، راجع <a href="https://ofac.treasury.gov/faqs/5">إرشادات المكتب لتقييم تطابق الأسماء</a>.</p>
     </section>
+    <section id="screening-calculator">
+      <h2>حاسبة مقارنة نتائج فحص الأسماء</h2>
+      <p>نسبة اكتشاف التطابقات = عدد الحالات التي استرجعت السجل الصحيح ÷ عدد حالات التطابق المتوقعة. نسبة التنبيهات الخاطئة = عدد حالات الأشخاص المختلفين التي أثارت تنبيهًا ÷ إجمالي حالات الأشخاص المختلفين.</p>
+      <p>أدخل أعداد الحالات في عينة واحدة لكلا النظامين. احسب الحالة مرة واحدة ولو نتج عنها أكثر من تنبيه. القيم الأولية للتوضيح فقط. تتم الحسابات داخل المتصفح.</p>
+      <form id="comparison" class="practice-form" hidden autocomplete="off">
+        <div class="sample-counts">
+          <label>حالات لها تطابق متوقع<input name="positive" type="number" min="1" max="1000000000" step="1" value="20" required></label>
+          <label>حالات لأشخاص مختلفين<input name="negative" type="number" min="1" max="1000000000" step="1" value="80" required></label>
+        </div>
+        <fieldset>
+          <legend>النظام الأول</legend>
+          <label>حالات استرجعت السجل الصحيح<input name="aHits" type="number" min="0" max="1000000000" step="1" value="18" required></label>
+          <label>حالات لأشخاص مختلفين أثارت تنبيهًا<input name="aAlerts" type="number" min="0" max="1000000000" step="1" value="8" required></label>
+          <output name="aResult" aria-live="polite"></output>
+        </fieldset>
+        <fieldset>
+          <legend>النظام الثاني</legend>
+          <label>حالات استرجعت السجل الصحيح<input name="bHits" type="number" min="0" max="1000000000" step="1" value="19" required></label>
+          <label>حالات لأشخاص مختلفين أثارت تنبيهًا<input name="bAlerts" type="number" min="0" max="1000000000" step="1" value="16" required></label>
+          <output name="bResult" aria-live="polite"></output>
+        </fieldset>
+        <button type="reset">استعادة المثال</button>
+      </form>
+    </section>
+    <script src="assets/screening-comparison.js" defer></script>
     <section>
       <h2>كيف يراجع المحلّل تشابه اسمين؟</h2>
       <p>في مثال تدريبي، يقدّم العميل اسمه بصيغة «عبد الرحمن» بينما يرد في السجل «عبدالرحمن». اختلاف المسافة قد يفسّر التشابه، لكنه وحده لا يكفي لإثبات الهوية. يراجع المحلّل الاسم الكامل وبيانات التمييز المتاحة مثل تاريخ الميلاد والجنسية، ثم يسجّل سبب استبعاد النتيجة أو إحالتها لمراجعة إضافية وفق سياسة المؤسسة.</p>
