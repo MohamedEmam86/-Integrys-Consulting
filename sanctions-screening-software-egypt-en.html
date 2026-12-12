@@ -127,6 +127,7 @@
 }
   </script>
   <link rel="stylesheet" href="assets/whatsapp.css">
+  <link rel="stylesheet" href="assets/practice-tools.css">
 </head>
 <body>
   <nav class="service-nav" aria-label="Site links"><div class="wrap-n">
@@ -169,6 +170,31 @@
       </ol>
       <p>For alerts involving an actual OFAC listing, see <a href="https://ofac.treasury.gov/faqs/5">OFAC’s guidance on assessing a potential name match</a>.</p>
     </section>
+    <section id="screening-calculator">
+      <h2>Compare two name screening tools</h2>
+      <p>Recall is the share of expected matches that retrieved the correct record. The false positive rate is the share of unrelated cases that triggered an alert. In the example, tool B finds one more match than A and flags eight more unrelated cases for review.</p>
+      <p>Use the same sample for both tools. Count each case once even if it generates several alerts. The example counts are hypothetical and describe no commercial product. Calculations run in your browser.</p>
+      <form id="comparison" class="practice-form" hidden autocomplete="off">
+        <div class="sample-counts">
+          <label>Expected matches<input name="positive" type="number" min="1" max="1000000000" step="1" value="20" required></label>
+          <label>Unrelated cases<input name="negative" type="number" min="1" max="1000000000" step="1" value="80" required></label>
+        </div>
+        <fieldset>
+          <legend>Tool A</legend>
+          <label>Correct records retrieved<input name="aHits" type="number" min="0" max="1000000000" step="1" value="18" required></label>
+          <label>Unrelated cases that triggered alerts<input name="aAlerts" type="number" min="0" max="1000000000" step="1" value="8" required></label>
+          <output name="aResult" aria-live="polite"></output>
+        </fieldset>
+        <fieldset>
+          <legend>Tool B</legend>
+          <label>Correct records retrieved<input name="bHits" type="number" min="0" max="1000000000" step="1" value="19" required></label>
+          <label>Unrelated cases that triggered alerts<input name="bAlerts" type="number" min="0" max="1000000000" step="1" value="16" required></label>
+          <output name="bResult" aria-live="polite"></output>
+        </fieldset>
+        <button type="reset">Reset example</button>
+      </form>
+    </section>
+    <script src="assets/screening-comparison.js" defer></script>
     <section>
       <h2>Frequently asked questions</h2>
       <dl>

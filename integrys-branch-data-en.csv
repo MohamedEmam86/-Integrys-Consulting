@@ -1,0 +1,2 @@
+﻿Branch,Source,Meter or asset ID,From,To,Quantity,Unit,Fuel or gas type,Document ID,Owner,Measured or estimated,Notes and estimation method
+Example,Electricity,M-01,2025-01-01,2025-01-31,12000,kWh,,INV-01,Accounts,Measured,Remove example row before use
