@@ -39,12 +39,19 @@ Technology Partner: Mohamed Emam (محمد إمام)
 - [Sanctions lists guide (Arabic)](https://integrysconsult.com/sanctions-lists-guide.html)
 
 ## ComplyNex platform (كومبلاينيكس)
+- [Compliance management and GRC software in Egypt (English)](https://integrysconsult.com/compliance-management-system-egypt-en.html)
+- [Carbon accounting software in Egypt (English)](https://integrysconsult.com/carbon-footprint-software-egypt-en.html)
+- [Check annual electricity meter coverage](https://integrysconsult.com/carbon-footprint-software-egypt-en.html#meter-coverage)
+- [Sanctions screening test for banks](https://integrysconsult.com/sanctions-screening-software-egypt-en.html#bank-test)
 - [Compliance management system (Arabic)](https://integrysconsult.com/compliance-management-system-egypt.html)
 - [Sanctions screening software (English)](https://integrysconsult.com/sanctions-screening-software-egypt-en.html)
 - [Sanctions screening system (Arabic)](https://integrysconsult.com/sanctions-screening-software-egypt.html)
 - [Carbon footprint software (Arabic)](https://integrysconsult.com/carbon-footprint-software-egypt.html)
 - [ComplyNex overview](https://integrysconsult.com/complynex.html): sanctions and PEP screening, AML, transaction monitoring, governance, ESG and CBE/FRA reporting, hostable on the client's own servers.
 - [Arabic name sanctions screening (Arabic)](https://integrysconsult.com/arabic-name-screening.html): how ComplyNex handles Arabic spelling and transliteration variants (e.g. «عبد الرحمن» vs «عبدالرحمن», Mohamed/Muhammad).
+
+- [Vessel tracking and screening](https://integrysconsult.com/vessel-tracking-screening-egypt-en.html)
+- [Dual-use goods screening](https://integrysconsult.com/dual-use-goods-screening-egypt-en.html)
 
 ## More
 - [Insights and compliance infographics](https://integrysconsult.com/insights.html)
