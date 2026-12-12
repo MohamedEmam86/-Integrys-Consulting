@@ -10,7 +10,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ComplyNex | Sanctions Screening &amp; Compliance Platform</title>
-<meta name="description" content="ComplyNex (كومبلاينيكس) is an Egyptian sanctions screening and compliance platform by Integrys Consulting: Arabic-native sanctions and PEP screening, AML and transaction monitoring, ESG and carbon, enterprise risk, governance and CBE/FRA regulatory reporting — hosted on your own infrastructure. منصة مصرية متخصصة في فحص العقوبات وإدارة الالتزام.">
+<meta name="description" content="ComplyNex by Integrys Consulting brings AML, Arabic sanctions screening, GRC, carbon accounting and regulatory reporting to financial institutions in Egypt.">
 <link rel="canonical" href="https://integrysconsult.com/complynex.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
@@ -131,16 +131,8 @@ h2.st{font-size:clamp(26px,3.4vw,38px);font-weight:800;color:var(--nav);margin-b
 .ul li::before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--teal2)}
 [dir="rtl"] .ul li{padding-left:0;padding-right:26px}
 [dir="rtl"] .ul li::before{left:auto;right:0}
-table.cmp{width:100%;border-collapse:separate;border-spacing:0 8px}
-table.cmp td{padding:15px 18px;font-size:14.5px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-table.cmp td:first-child{border-left:1px solid var(--line);border-radius:10px 0 0 10px;color:var(--nav);font-weight:500}
-table.cmp td:last-child{border-right:1px solid var(--line);border-radius:0 10px 10px 0;text-align:center;width:150px}
-table.cmp td.mid{text-align:center;width:170px;color:#B0492F}
-table.cmp th{font-size:12.5px;font-weight:700;color:var(--body);padding:0 18px 8px;text-align:center}
-table.cmp th:first-child{text-align:left}
-[dir="rtl"] table.cmp th:first-child{text-align:right}
-.yes{color:#0E8A6A;font-weight:800;font-size:17px}
-.no{color:#B0492F;font-weight:800;font-size:16px}
+html[lang="ar"] [data-module-lang="en"],html[lang="en"] [data-module-lang="ar"]{display:none}
+.card.d a{display:inline-block;color:#81EDDA;text-decoration:underline;margin-top:16px;font-weight:600}
 .cta{background:linear-gradient(160deg,#0D2B4E 0%,#081D36 100%);border-radius:16px;padding:52px 44px;text-align:center;position:relative;overflow:hidden}
 .cta h2{font-size:clamp(25px,3.2vw,36px);font-weight:800;color:#fff;margin-bottom:12px}
 .cta p{color:#C7D6E4;max-width:620px;margin:0 auto 26px;font-size:15.5px}
@@ -222,7 +214,7 @@ body.bk-lock{overflow:hidden}
         <span class="eyebrow" data-en="Integrys In-House Platform" data-ar="منصة إنتيجريس الداخلية">Integrys In-House Platform</span>
         <h1>ComplyNex</h1>
         <div class="hero-tag" data-en="The compliance operating system built exclusively for the Egyptian market." data-ar="نظام تشغيل الامتثال المصمم خصيصاً للسوق المصري.">The compliance operating system built exclusively for the Egyptian market.</div>
-        <p data-en="Most Egyptian institutions run compliance across five or more disconnected tools. ComplyNex replaces them with one system — financial crime, enterprise risk, ESG and carbon, governance, conduct and regulatory reporting — hosted on your own infrastructure." data-ar="تدير معظم المؤسسات المصرية الامتثال عبر خمس أدوات منفصلة أو أكثر. تستبدلها كومبلاي‑نكس بنظام واحد — الجرائم المالية وإدارة المخاطر والاستدامة والبصمة الكربونية والحوكمة والسلوك والتقارير الرقابية — مستضاف على بنيتكم التحتية.">Most Egyptian institutions run compliance across five or more disconnected tools. ComplyNex replaces them with one system — financial crime, enterprise risk, ESG and carbon, governance, conduct and regulatory reporting — hosted on your own infrastructure.</p>
+        <p data-en="ComplyNex is compliance management software from Integrys Consulting for banks and non-bank financial institutions in Egypt. It brings AML, Arabic name screening, governance, risk and compliance (GRC), carbon accounting and regulatory reporting into one platform." data-ar="كومبلاينيكس نظام لإدارة الالتزام من إنتيجريس للاستشارات للبنوك والمؤسسات المالية غير المصرفية في مصر. يجمع مكافحة غسل الأموال وفحص الأسماء العربية والحوكمة وإدارة المخاطر وحساب البصمة الكربونية والتقارير الرقابية في منصة واحدة.">ComplyNex is compliance management software from Integrys Consulting for banks and non-bank financial institutions in Egypt. It brings AML, Arabic name screening, governance, risk and compliance (GRC), carbon accounting and regulatory reporting into one platform.</p>
         <div class="hero-pills">
           <span class="pill">AML/CFT</span><span class="pill">ESG &amp; Carbon</span><span class="pill">Enterprise Risk</span>
           <span class="pill">KYC/KYB</span><span class="pill">Governance</span><span class="pill">On-Premise</span>
@@ -232,21 +224,20 @@ body.bk-lock{overflow:hidden}
           <a class="btn btn-o" href="#pillars" data-en="See the Modules" data-ar="استعرض الوحدات">See the Modules</a>
         </div>
       </div>
-      <div><img src="shots/dash.jpg" alt="ComplyNex executive dashboard" class="shot" loading="lazy"></div>
+      <div><img src="shots/dash.jpg" alt="ComplyNex executive dashboard" class="shot" loading="eager" fetchpriority="high"></div>
     </div>
   </div>
 </section>
 
 <section class="section alt" id="problem">
   <div class="container">
-    <span class="label" data-en="The problem" data-ar="المشكلة">The problem</span>
-    <h2 class="st" data-en="Compliance runs on disconnected tools" data-ar="الامتثال يعمل على أدوات منفصلة">Compliance runs on disconnected tools</h2>
-    <p class="ss" data-en="Spreadsheets for the risk register. Email chains for approvals. A global screening tool blind to Arabic names. Separate HR software for training. Evidence assembled by hand before every inspection." data-ar="جداول بيانات لسجل المخاطر. سلاسل بريد إلكتروني للموافقات. أداة فحص عالمية لا تقرأ الأسماء العربية. برامج موارد بشرية منفصلة للتدريب. وأدلة تُجمع يدوياً قبل كل تفتيش.">Spreadsheets for the risk register. Email chains for approvals. A global screening tool blind to Arabic names. Separate HR software for training. Evidence assembled by hand before every inspection.</p>
+    <h2 class="st" data-en="Can you reconstruct a decision during an inspection?" data-ar="هل تستطيع تتبّع قرار عند التفتيش؟">Can you reconstruct a decision during an inspection?</h2>
+    <p class="ss" data-en="Pick a closed alert. Ask a colleague to trace it from the original match to the final approval using the records available to the team. Check four points." data-ar="اختر تنبيهًا مغلقًا واطلب من زميل تتبّعه من التطابق الأولي حتى الموافقة النهائية اعتمادًا على السجلات المتاحة للفريق. راجع أربع نقاط.">Pick a closed alert. Ask a colleague to trace it from the original match to the final approval using the records available to the team. Check four points.</p>
     <div class="grid4">
-      <div class="card"><div class="stat">5+</div><div class="stat-l" data-en="Disconnected tools replaced by one system" data-ar="أدوات منفصلة يستبدلها نظام واحد">Disconnected tools replaced by one system</div></div>
-      <div class="card"><div class="stat">55,203</div><div class="stat-l" data-en="Transactions monitored continuously" data-ar="معاملة تُراقب باستمرار">Transactions monitored continuously</div></div>
-      <div class="card"><div class="stat">2.5M+</div><div class="stat-l" data-en="Screening records across 8 sources" data-ar="سجل فحص عبر 8 مصادر">Screening records across 8 sources</div></div>
-      <div class="card"><div class="stat">48h</div><div class="stat-l" data-en="SLA clock on every alert, auto-escalated" data-ar="مهلة على كل تنبيه مع تصعيد تلقائي">SLA clock on every alert, auto-escalated</div></div>
+      <div class="card"><div class="num">01</div><h3 data-en="What triggered the alert?" data-ar="ما سبب التنبيه؟">What triggered the alert?</h3></div>
+      <div class="card"><div class="num">02</div><h3 data-en="Who reviewed the match?" data-ar="من راجع التطابق؟">Who reviewed the match?</h3></div>
+      <div class="card"><div class="num">03</div><h3 data-en="Which evidence supported the decision?" data-ar="ما المستندات التي استند إليها القرار؟">Which evidence supported the decision?</h3></div>
+      <div class="card"><div class="num">04</div><h3 data-en="When was the case closed and by whom?" data-ar="متى أُغلقت الحالة ومن اعتمد الإغلاق؟">When was the case closed and by whom?</h3></div>
     </div>
   </div>
 </section>
@@ -254,7 +245,7 @@ body.bk-lock{overflow:hidden}
 <section class="section" id="pillars">
   <div class="container">
     <span class="label" data-en="What is inside" data-ar="ما بداخلها">What is inside</span>
-    <h2 class="st" data-en="Five pillars, one platform" data-ar="خمس ركائز ومنصة واحدة">Five pillars, one platform</h2>
+    <h2 class="st" data-en="Six modules, one platform" data-ar="ست وحدات في منصة واحدة">Six modules, one platform</h2>
     <p class="ss" data-en="Deploy the modules you need today and add the rest as the compliance function matures. Every module writes to the same risk register, the same control library and the same evidence trail." data-ar="ابدأ بالوحدات التي تحتاجها اليوم وأضف الباقي مع نضوج وظيفة الامتثال. كل وحدة تكتب في نفس سجل المخاطر ونفس مكتبة الضوابط ونفس سجل الأدلة.">Deploy the modules you need today and add the rest as the compliance function matures. Every module writes to the same risk register, the same control library and the same evidence trail.</p>
     <div class="grid3">
       <div class="card"><div class="num">01</div><h3 data-en="Financial Crime" data-ar="الجرائم المالية">Financial Crime</h3><p data-en="AML programme, transaction monitoring with SLA clocks, Arabic-native sanctions and PEP screening, adverse media, eKYC and merchant KYB onboarding." data-ar="برنامج مكافحة غسل الأموال، مراقبة المعاملات بمهل زمنية، فحص العقوبات والأشخاص السياسيين بالعربية، الأخبار السلبية، والتحقق الرقمي من العملاء والتجار.">AML programme, transaction monitoring with SLA clocks, Arabic-native sanctions and PEP screening, adverse media, eKYC and merchant KYB onboarding.</p></div>
@@ -285,18 +276,12 @@ body.bk-lock{overflow:hidden}
 
 <section class="section dark" id="egypt">
   <div class="container">
-    <span class="label" data-en="Why not a global platform" data-ar="لماذا ليست منصة عالمية">Why not a global platform</span>
-    <h2 class="st" data-en="Built for the region. Ready for the exam." data-ar="مصممة للمنطقة. جاهزة للتفتيش.">Built for the region. Ready for the exam.</h2>
-    <p class="ss" data-en="Global compliance platforms are built for Western regulators and Latin-script names. The gaps show up exactly where an Egyptian institution is examined." data-ar="المنصات العالمية مصممة للجهات الرقابية الغربية وللأسماء اللاتينية. وتظهر الفجوات تحديداً حيث تُفحص المؤسسة المصرية.">Global compliance platforms are built for Western regulators and Latin-script names. The gaps show up exactly where an Egyptian institution is examined.</p>
-    <table class="cmp">
-      <tr><th data-en="Capability" data-ar="القدرة">Capability</th><th data-en="Generic global SaaS" data-ar="منصة عالمية عامة">Generic global SaaS</th><th style="color:var(--teal2)">ComplyNex</th></tr>
-      <tr><td data-en="Transliteration-aware Arabic name matching" data-ar="مطابقة الأسماء العربية مع مراعاة الكتابة الصوتية">Transliteration-aware Arabic name matching</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-      <tr><td data-en="Local EMLCU and Egypt-specific PEP databases" data-ar="قواعد بيانات وحدة غسل الأموال والأشخاص السياسيين المصريين">Local EMLCU and Egypt-specific PEP databases</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-      <tr><td data-en="CBE and FRA regulatory reporting calendar" data-ar="تقويم التقارير الرقابية للبنك المركزي والرقابة المالية">CBE and FRA regulatory reporting calendar</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-      <tr><td data-en="Arabic-language adverse media monitoring" data-ar="مراقبة الأخبار السلبية باللغة العربية">Arabic-language adverse media monitoring</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-      <tr><td data-en="On-premise hosting for data sovereignty" data-ar="استضافة داخلية لسيادة البيانات">On-premise hosting for data sovereignty</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-      <tr><td data-en="GRC, financial crime, ESG and carbon in one system" data-ar="الحوكمة والجرائم المالية والاستدامة والكربون في نظام واحد">GRC, financial crime, ESG and carbon in one system</td><td class="mid"><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-    </table>
+    <h2 class="st" data-en="Three tests for a ComplyNex demo in Egypt" data-ar="ثلاثة اختبارات عند تجربة كومبلاينيكس في مصر">Three tests for a ComplyNex demo in Egypt</h2>
+    <div class="grid3">
+      <div class="card d"><h3 data-en="Compliance management" data-ar="إدارة الالتزام">Compliance management</h3><p data-en="Choose one filing. Identify its owner, deadline and proof of submission." data-ar="اختر تقريرًا دوريًا وحدّد المسؤول عنه والموعد النهائي وإثبات التسليم.">Choose one filing. Identify its owner, deadline and proof of submission.</p><a data-module-lang="en" href="compliance-management-system-egypt-en.html#module-selection">Choose a GRC module</a><a data-module-lang="ar" href="compliance-management-system-egypt.html#module-selection">اختيار وحدة الالتزام</a></div>
+      <div class="card d"><h3 data-en="Sanctions screening" data-ar="فحص العقوبات">Sanctions screening</h3><p data-en="Use the same sample names to compare missed matches and unnecessary alerts." data-ar="استخدم عينة الأسماء نفسها لمقارنة التطابقات الفائتة والتنبيهات غير الضرورية.">Use the same sample names to compare missed matches and unnecessary alerts.</p><a data-module-lang="en" href="sanctions-screening-software-egypt-en.html#bank-test">Open the screening test</a><a data-module-lang="ar" href="sanctions-screening-software-egypt.html#bank-test">اختبار فحص الأسماء</a></div>
+      <div class="card d"><h3 data-en="Carbon accounting" data-ar="حساب البصمة الكربونية">Carbon accounting</h3><p data-en="Check whether 144 monthly records really cover 12 meters for a full year." data-ar="تحقّق مما إذا كان ١٤٤ سجلًا شهريًا يغطّي فعلًا ١٢ عدّادًا على مدار سنة كاملة.">Check whether 144 monthly records really cover 12 meters for a full year.</p><a data-module-lang="en" href="carbon-footprint-software-egypt-en.html#meter-coverage">Check meter records</a><a data-module-lang="ar" href="carbon-footprint-software-egypt.html#meter-coverage">فحص سجلات العدادات</a></div>
+    </div>
   </div>
 </section>
 
