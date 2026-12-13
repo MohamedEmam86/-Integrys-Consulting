@@ -1,0 +1,30 @@
+#aiWelcome{box-sizing:border-box;color:#f1fffc;position:fixed;inset:0;padding:0;margin:auto;width:min(94vw,1450px);height:min(93vh,980px);height:min(93dvh,980px);max-width:none;max-height:none;background:#04131c;border:1px solid #99f5d94a;border-radius:20px;overflow:hidden;box-shadow:0 30px 120px #000b;font-family:inherit}
+#aiWelcome:not([open]){display:none}
+#aiWelcome::backdrop{background:rgba(1,10,18,.81);backdrop-filter:blur(10px)}
+html:has(#aiWelcome[open]),body:has(#aiWelcome[open]){overflow:hidden;overscroll-behavior:none}
+#aiWelcome .aiShell{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr)}
+#aiWelcome .aiTop{display:flex;align-items:center;gap:10px;padding:9px 16px;border-bottom:1px solid #b5f6ff21;background:#071d29}
+#aiWelcome .aiSpace{flex:1}
+#aiWelcome button,#aiWelcome a{box-sizing:border-box;appearance:none;background:transparent;display:inline-flex;align-items:center;justify-content:center;font:600 14px/1.25 Tajawal,Arial,sans-serif;color:inherit;min-height:38px;border:1px solid #c8ffff35;border-radius:40px;cursor:pointer;padding:0 15px;text-decoration:none;white-space:nowrap}
+#aiWelcome #aiDismiss{font:400 25px/1 Arial;width:38px;padding:0}
+#aiWelcome #aiSkip{border-color:transparent;padding-inline:5px}
+#aiWelcome #aiPage{color:#05231e;background:#70f5d0}
+#aiWelcome #aiVolume{gap:7px}
+#aiWelcome #aiVolume svg{width:17px;height:17px;flex-shrink:0}
+#aiWelcome button:hover,#aiWelcome a:hover{border-color:#88ffdc;background-color:#ffffff14}
+#aiWelcome :focus-visible{outline:2px solid #fff;outline-offset:2px}
+#aiWelcome #aiScreen{min-height:0;overflow:hidden;background:#04151f}
+#aiWelcome iframe{width:100%;height:100%;border:none;display:block}
+@media(max-width:720px){
+#aiWelcome{width:98vw;height:97vh;height:97dvh;border-radius:14px}
+#aiWelcome .aiTop{gap:4px;padding:7px 6px}
+#aiWelcome button,#aiWelcome a{font-size:12px;padding-inline:9px}
+#aiWelcome #aiVolume{gap:4px}
+}
+@media(max-width:380px){
+#aiWelcome .aiSpace{display:none}
+#aiWelcome .aiTop{justify-content:space-between;padding-inline:4px}
+#aiWelcome button,#aiWelcome a{font-size:11px;padding-inline:6px}
+#aiWelcome #aiDismiss{width:32px}
+#aiWelcome #aiVolume svg{display:none}
+}

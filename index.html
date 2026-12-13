@@ -408,6 +408,8 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
 
   <link rel="stylesheet" href="assets/section-navigation.css">
   <link rel="stylesheet" href="assets/whatsapp.css">
+<link rel="stylesheet" href="/ai/welcome.css">
+<script src="/ai/welcome.js" defer></script>
 </head>
 <body class="no-js">
 <script>document.body.classList.remove('no-js')</script>
@@ -468,6 +470,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
         <button type="button" aria-expanded="false"><span class="section-name" style="--section-tone:#b5b8ed"><svg class="topic-icon" aria-hidden="true" focusable="false"><use href="assets/topic-icons.svg#BookOpen"></use></svg><span data-en="Knowledge &amp; training" data-ar="المعرفة والتدريب">Knowledge &amp; training</span></span></button>
         <div class="dd-menu">
           <a href="insights.html" data-en="Insights and articles" data-ar="الرؤى والمقالات">Insights and articles</a>
+          <a href="/ai/?lang=en" data-ar-url="/ai/" data-en-url="/ai/?lang=en" data-en="Integrys AI · Interactive film" data-ar="حلول الذكاء الاصطناعي · عرض تفاعلي">Integrys AI · Interactive film</a>
           <a href="https://academy.integrysconsult.com/academy/?utm_source=integrysconsult&amp;utm_medium=nav" data-en="Integrys Academy" data-ar="أكاديمية إنتيجريس">Integrys Academy</a>
           <a href="aml-egypt-guide.html" data-en="AML in Egypt" data-ar="دليل مكافحة غسل الأموال في مصر (بالإنجليزية)">AML in Egypt</a>
           <a href="aml-law-egypt-guide.html" data-en="Egyptian AML law (Arabic)" data-ar="دليل قانون مكافحة غسل الأموال">Egyptian AML law (Arabic)</a>
@@ -514,6 +517,7 @@ footer{padding:46px 0 28px;border-top:1px solid var(--line);color:#8AA0B6;font-s
         <div class="ctas rv d2">
           <button class="btn btn-p" type="button" onclick="openEnquiry('booking')" data-en="Book a consultation" data-ar="احجز استشارة">Book a consultation</button>
           <a class="btn btn-g" href="#services" data-en="Explore our services" data-ar="اكتشف خدماتنا">Explore our services</a>
+          <a class="btn btn-g" id="showAI" href="/ai/?lang=en" data-ar-url="/ai/" data-en-url="/ai/?lang=en" data-en="▶ Watch Integrys AI" data-ar="▶ شاهد عرض إنتيجريس">▶ Watch Integrys AI</a>
         </div>
         <div class="tag3 rv d3"><span data-en="Egypt" data-ar="مصر">Egypt</span><span data-en="Saudi Arabia" data-ar="السعودية">Saudi Arabia</span><span data-en="UAE" data-ar="الإمارات">UAE</span><span data-en="MENA" data-ar="الشرق الأوسط">MENA</span><button type="button" id="pauseType" aria-pressed="false" data-en="Pause typing" data-ar="إيقاف الكتابة مؤقتًا">Pause typing</button></div>
       </div>
@@ -1267,5 +1271,17 @@ async function sendForm(formData) {
   <img src="assets/whatsapp-chat.svg" width="24" height="24" alt="">
   <span class="wa-en" lang="en">Chat on WhatsApp</span><span class="wa-ar" lang="ar">راسلنا على واتساب</span>
 </a>
+<dialog id="aiWelcome" aria-label="Integrys AI">
+  <div class="aiShell">
+    <div class="aiTop">
+      <button type="button" id="aiDismiss" autofocus aria-label="Close">×</button>
+      <button type="button" id="aiSkip">Skip ad</button>
+      <div class="aiSpace"></div>
+      <button type="button" id="aiVolume" disabled>Audio</button>
+      <a id="aiPage" href="/ai/">Open full page ↗</a>
+    </div>
+    <div id="aiScreen"></div>
+  </div>
+</dialog>
 </body>
 </html>

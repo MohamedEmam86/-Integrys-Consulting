@@ -7,6 +7,9 @@
     var ar = l === 'ar';
     document.documentElement.lang = l;
     document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ai-scene]').forEach(function(a){
+      a.href = 'ai/?lang=' + (ar ? 'ar' : 'en') + '&scene=' + a.dataset.aiScene;
+    });
     var lbl = document.getElementById('langLabel');
     if (lbl) lbl.textContent = ar ? 'English' : 'العربية';
     document.querySelectorAll('[data-en]').forEach(function(el){
