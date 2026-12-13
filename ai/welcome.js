@@ -4,7 +4,7 @@
   if(!popup || !launch || typeof popup.showModal!=='function') return;
   const screen=document.getElementById('aiScreen'), dismiss=document.getElementById('aiDismiss'),
         skip=document.getElementById('aiSkip'), sound=document.getElementById('aiVolume'),
-        page=document.getElementById('aiPage'), key='integrys.intro.ar3';
+        page=document.getElementById('aiPage');
   let frame=null, lang='ar', ready=false;
   const text=(ar,en)=>lang==='ar'?ar:en;
   const state=()=>frame?.contentWindow?.integrysPresentation;
@@ -28,7 +28,6 @@
     frame.allow='autoplay; fullscreen';
     frame.src='/ai/?popup=1&lang='+lang;
     ready=false;labels();popup.showModal();screen.replaceChildren(frame);
-    try{sessionStorage.setItem(key,'1')}catch{}
   }
   function close(){
     if(!popup.open)return;
@@ -58,6 +57,7 @@
   });
   window.addEventListener('pagehide',close);
   window.addEventListener('hashchange',()=>{if(location.hash)close()});
-  let seen=false;try{seen=sessionStorage.getItem(key)==='1'}catch{}
-  if(!seen&&(!location.hash||location.hash==='#home'))open();
+  // A direct section link should land on its target. Reloading always replays the film.
+  const reload=performance.getEntriesByType('navigation')[0]?.type==='reload';
+  if(reload||!location.hash||location.hash==='#home')open();
 })();
