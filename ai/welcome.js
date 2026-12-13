@@ -4,8 +4,8 @@
   if(!popup || !launch || typeof popup.showModal!=='function') return;
   const screen=document.getElementById('aiScreen'), dismiss=document.getElementById('aiDismiss'),
         skip=document.getElementById('aiSkip'), sound=document.getElementById('aiVolume'),
-        page=document.getElementById('aiPage'), key='integrys.intro.v2';
-  let frame=null, lang='en', ready=false;
+        page=document.getElementById('aiPage'), key='integrys.intro.ar3';
+  let frame=null, lang='ar', ready=false;
   const text=(ar,en)=>lang==='ar'?ar:en;
   const state=()=>frame?.contentWindow?.integrysPresentation;
   function labels(){
@@ -20,9 +20,9 @@
     sound.setAttribute('aria-label',title);
     sound.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 4 5 9H2v6h3l6 5z'+(enabled?'M15 8q4 4 0 8m3-11q7 7 0 14':'M16 9l6 6m0-6-6 6')+'"/></svg>'+title;
   }
-  function open(manual){
+  function open(){
     if(popup.open)return;
-    lang=document.documentElement.lang==='ar'||(!manual && /^ar/i.test(navigator.language))?'ar':'en';
+    lang='ar';
     frame=document.createElement('iframe');
     frame.title=text('فيلم إنتيجريس التفاعلي','Integrys interactive film');
     frame.allow='autoplay; fullscreen';
@@ -54,10 +54,10 @@
     close();location.assign(href);
   };
   launch.addEventListener('click',e=>{
-    if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();open(true)}
+    if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();open()}
   });
   window.addEventListener('pagehide',close);
   window.addEventListener('hashchange',()=>{if(location.hash)close()});
   let seen=false;try{seen=sessionStorage.getItem(key)==='1'}catch{}
-  if(!seen&&(!location.hash||location.hash==='#home'))open(false);
+  if(!seen&&(!location.hash||location.hash==='#home'))open();
 })();
