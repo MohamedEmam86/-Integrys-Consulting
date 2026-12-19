@@ -57,7 +57,5 @@
   });
   window.addEventListener('pagehide',close);
   window.addEventListener('hashchange',()=>{if(location.hash)close()});
-  // A direct section link should land on its target. Reloading always replays the film.
-  const reload=performance.getEntriesByType('navigation')[0]?.type==='reload';
-  if(reload||!location.hash||location.hash==='#home')open();
+  // The film opens only when the visitor clicks the "Watch Integrys AI" button.
 })();
