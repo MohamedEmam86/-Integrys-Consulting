@@ -40,6 +40,7 @@ function controls(){
  $('primary').innerHTML=idx===END?t('ابدأ التقييم','Find my pilot')+arrows():started?action:icon('play')+t('شاهد وجرّب','Play & explore')+'<small dir="ltr">01:40</small>';
 }
 function translate(){
+ document.querySelectorAll('#applications [data-ar]').forEach(el=>{el.textContent=el.dataset[en?'en':'ar'];if(el.dataset.try)el.href='?scene='+el.dataset.try+(en?'&lang=en':'')});
  document.documentElement.lang=t('ar','en');document.documentElement.dir=t('rtl','ltr');
  document.title=t('إنتيجريس | حلول الذكاء الاصطناعي للأعمال','Integrys | AI for Business');
  $('lang').innerHTML=icon('globe')+t('EN','العربية');
@@ -107,7 +108,7 @@ $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exi
 document.addEventListener('fullscreenchange',controls);
 document.addEventListener('visibilitychange',()=>{last=performance.now();audioSync()});
 document.addEventListener('keydown',e=>{
- if(dialog.open||e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input')||!started)return;
+ if(window.scrollY>=innerHeight*.75||dialog.open||e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input')||!started)return;
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();jump(at+(e.key==='ArrowRight'?5:-5))}
  if(e.code==='Space'&&!e.target.closest('button,a')){e.preventDefault();toggle()}
 });
@@ -360,6 +361,10 @@ function tick(ms){
 }
 new ResizeObserver(resize).observe(canvas);
 translate();resize();
+if(!embedded){
+ const apps=document.getElementById('applications');
+ new IntersectionObserver(entries=>{if(entries[0].isIntersecting&&playing&&window.scrollY>innerHeight*.65)run(false)},{rootMargin:'0px 0px -65% 0px'}).observe(apps);
+}
 const initial=cases.findIndex(s=>s.key===new URLSearchParams(location.search).get('scene'));
 if(initial>=0)pick(initial+1);
 if(embedded){
