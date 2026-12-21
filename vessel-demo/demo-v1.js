@@ -80,7 +80,7 @@ const trainingList=samples.filter(s=>s.scenario!==null).map(s=>({
 const match=s=>trainingList.find(entry=>entry.imo===s.imo);
 
 const $=id=>document.getElementById(id),txt=(id,value)=>$(id).textContent=value,el=(k,v)=>{const o=document.createElement(k);o.textContent=v;return o};
-let ar=new URLSearchParams(location.search).get('lang')!=='en',current=samples[0],playing=0,fraction=1,tab='track',filter='all';
+let ar=new URLSearchParams(location.search).get('lang')!=='en',current=samples[location.hash==='#goods'?1:0],playing=0,fraction=1,tab=['#goods','#check'].includes(location.hash)?location.hash.slice(1):'track',filter='all';
 const t=(a,e)=>ar?a:e;
 ;
 const chart=$('chart'),ctx=chart.getContext('2d'),view={x:0,y:0,z:0,w:0,h:0};
@@ -146,7 +146,7 @@ function stop(){cancelAnimationFrame(playing);playing=0;fraction=1;$('play').tex
 $('play').onclick=()=>{if(playing)return stop();let start=performance.now();$('play').textContent=t('إنهاء ■','■ Stop');function run(now){fraction=Math.min(1,(now-start)/6000);if(fraction>=1)return stop();draw();playing=requestAnimationFrame(run)}playing=requestAnimationFrame(run)};
 ;
 function icon(code,size=20){
- const d={ship:'M3 14l9-4 9 4-3 6H6z M6 12V6h12v6M10 6V3h4v3M12 10v9',trace:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15',shield:'M12 2l9 4v6c0 5-5 8-9 10-4-2-9-5-9-10V6zM8 12l3 3 5-6',alert:'M12 2L2 20h20zM12 9v4m0 3v1',search:'M17 17l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0',list:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11',print:'M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM17 11h1'};
+ const d={box:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5V14',ship:'M3 14l9-4 9 4-3 6H6z M6 12V6h12v6M10 6V3h4v3M12 10v9',trace:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15',shield:'M12 2l9 4v6c0 5-5 8-9 10-4-2-9-5-9-10V6zM8 12l3 3 5-6',alert:'M12 2L2 20h20zM12 9v4m0 3v1',search:'M17 17l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0',list:'M4 6h1m4 0h11M4 12h1m4 0h11M4 18h1m4 0h11',print:'M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM17 11h1'};
  return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d[code]+'"/></svg>'
 }
 const lab=(id,ico,label)=>$(id).innerHTML=icon(ico,18)+label;
@@ -183,13 +183,19 @@ function detail(){
  <div class="result-table"><h3>${t('مقارنة بيانات الهوية','Identity comparison')}</h3><table><thead><tr><th>${t('الحقل','Field')}</th><th>${t('السفينة','Vessel')}</th><th>${t('القيد','Entry')}</th>${r?'<th>✓</th>':''}</tr></thead><tbody>${rows}</tbody></table>
  <p>${r?t('سبب النتيجة هو تطابق المعرّف التجريبي مع القيد. الاسم والعلم ونداء الراديو بيانات مساندة.','The demo identifier matches the entry. Name, flag and call sign support that match.'):t('لم يُعثر على المعرّف في القائمة التجريبية. لم تُفحص الملكية أو الأطراف المرتبطة.','The ID is absent from the training list. Ownership and related parties were not screened.')}</p></div></div>
  <div class="tip"><b>${t('الخطوة التالية في السيناريو','Next step in the scenario')}</b><p>${action}</p></div>
- <div class="actionline"><button id="print" class="mini">${icon('print',16)}${t('طباعة النتيجة أو حفظ PDF','Print or save PDF')}</button><span>${t('هذه نتيجة تدريبية ولا تصلح للاستخدام المصرفي.','Training result only. Not for banking decisions.')}</span></div>`;
- $('print').onclick=()=>window.print()
+ <div class="actionline"><button id="go-goods" class="mini">${icon('box',16)}${t('افحص بضاعة الشحنة','Screen the cargo')}</button><button id="print" class="mini">${icon('print',16)}${t('طباعة النتيجة أو حفظ PDF','Print or save PDF')}</button><span>${t('هذه نتيجة تدريبية ولا تصلح للاستخدام المصرفي.','Training result only. Not for banking decisions.')}</span></div>`;
+ $('go-goods').onclick=()=>openGoods();$('print').onclick=()=>window.print()
 }
 function show(pane,focus=false){
  tab=pane;stop();
- for(const id of ['track','check']){const selected=id===tab;$(id).setAttribute('aria-selected',selected);$(id).tabIndex=selected?0:-1}
+ for(const id of ['track','check','goods']){const selected=id===tab;$(id).setAttribute('aria-selected',selected);$(id).tabIndex=selected?0:-1}
  $('mapView').hidden=tab!=='track';$('screen').hidden=tab!=='check';
+ $('cargoView').hidden=tab!=='goods';document.body.dataset.active=tab;
+ if(tab==='goods')cargoRender();
+ const hash=tab==='track'?'':'#'+tab;
+ if(location.hash!==hash)history.replaceState(null,'',location.pathname+location.search+hash);
+ txt('read',tab==='goods'?t('خدمات فحص السلع ←','Explore goods screening →'):t('خدمات تمويل التجارة والسفن ←','Explore trade finance services →'));
+ $('read').href=(tab==='goods'?'/dual-use-goods-screening-egypt':'/vessel-tracking-screening-egypt')+t('','-en')+'.html';
  if(tab==='track')resize();
  if(focus)$(pane).focus({preventScroll:true})
 }
@@ -197,7 +203,7 @@ function render(){
  const s=current,r=match(s);
  txt('ship',s.name);$('shipicon').innerHTML=icon('ship',25);
  $('meta').innerHTML=type(s)+' · '+flag(s.flag)+' · <bdi>'+s.imo+'</bdi>';
- $('outcome').className='pill '+(r?'hit':'clear');lab('outcome',r?'alert':'shield',verdict(r));
+ $('outcome').className='pill '+(r?'hit':'clear');lab('outcome',r?'alert':'shield',t('السفينة · ','Vessel · ')+verdict(r));
  $('numbers').innerHTML='<div><span class="label">'+t('السرعة','Speed')+'</span><b>'+s.speed+' kn</b></div><div><span class="label">'+t('الاتجاه','Course')+'</span><b>'+s.course+'°</b></div>';
  txt('trip',t('محطات الرحلة','Voyage timeline'));$('itinerary').replaceChildren();
  const item=(id,label,c)=>{let n=el('li','');n.className=c;n.append(el('b',id?portname(id):t('في البحر','At sea')),el('small',label+(id?' · '+id:'')));$('itinerary').append(n)};
@@ -221,9 +227,18 @@ function choose(s,fromList=false){
  else{list();$('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'})}
  if(innerWidth<=980)$('workspace').scrollIntoView({block:'start'})
 }
+function openGoods(){show('goods',true);if(innerWidth<=980)$('workspace').scrollIntoView({block:'start'})}
+$('goods').onclick=openGoods;
+addEventListener('hashchange',()=>show(['#goods','#check'].includes(location.hash)?location.hash.slice(1):'track'));
 function inspect(){show('check',true);if(innerWidth<=980)$('workspace').scrollIntoView({block:'start'})}
 $('track').onclick=()=>show('track');$('check').onclick=inspect;$('outcome').onclick=inspect;$('scan').onclick=inspect;
-for(const k of ['track','check'])$(k).onkeydown=e=>{if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();show(e.key==='Home'?'track':e.key==='End'?'check':tab==='check'?'track':'check',true)}};
+const panes=['track','check','goods'];
+for(const k of panes)$(k).onkeydown=e=>{
+ if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;
+ e.preventDefault();
+ const step=(e.key==='ArrowRight')===ar?-1:1;
+ show(e.key==='Home'?panes[0]:e.key==='End'?panes[2]:panes[(panes.indexOf(tab)+3+step)%3],true)
+};
 $('pickMobile').onclick=()=>drawer(true);$('shade').onclick=$('close').onclick=()=>drawer(false);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&$('fleet').classList.contains('open'))drawer(false)});
 addEventListener('resize',()=>{if(innerWidth>980&&$('fleet').classList.contains('open'))drawer(false)});
@@ -250,19 +265,19 @@ function meter(){
 }
 function ui(){
  document.documentElement.dir=t('rtl','ltr');document.documentElement.lang=t('ar','en');
- document.title=t('تتبّع السفن وفحص العقوبات','Vessel tracking & screening')+' | Integrys';
- txt('title',t('تتبّع السفن وفحص العقوبات','Vessel tracking & screening'));
- txt('sub',t('جرّب ٢٠ سفينة خيالية. اختر سفينة لاستكشاف رحلتها ونتيجة فحصها.','Choose from 20 fictional vessels to explore their voyages and screening results.'));
+ document.title=t('تتبّع السفن وفحص السلع','Vessel & goods screening')+' | Integrys';
+ txt('title',t('تتبّع السفن وفحص السلع','Vessel & goods screening'));
+ txt('sub',t('اختر سفينة من ٢٠ مثالًا، وغيّر بنود الشحنة لتعرف سبب الإيقاف أو المراجعة.','Choose one of 20 fictional vessels. Change the cargo to see what triggers a hold or review.'));
  txt('language',t('English','العربية'));txt('cta',t('تواصل معنا','Contact us'));
  lab('submit','search',t('بحث','Find'));$('q').placeholder=t('اسم السفينة أو المعرّف','Vessel name or ID');$('q').setAttribute('aria-label',$('q').placeholder);
  txt('choose',t('سفن التجربة','Demo fleet'));txt('all',t('الكل','All'));txt('hits',t('تطابق · ١٠','Hits · 10'));txt('clear',t('لا تطابق · ١٠','Clear · 10'));
- lab('pickMobile','list',t('السفن (٢٠)','Fleet (20)'));lab('track','trace',t('تتبّع السفينة','Vessel Tracking'));lab('check','shield',t('فحص العقوبات','Vessel Screening'));
+ lab('pickMobile','list',t('السفن (٢٠)','Fleet (20)'));lab('track','trace',t('تتبّع السفينة','Vessel Tracking'));lab('check','shield',t('فحص العقوبات','Vessel Screening'));lab('goods','box',t('فحص السلع ذات الاستخدام المزدوج','Dual Use Goods Screening'));
  for(const [id,k] of [['plus',t('تكبير','Zoom in')],['minus',t('تصغير','Zoom out')],['home',t('توسيط','Fit voyage')],['close',t('إغلاق','Close')]])$(id).setAttribute('aria-label',k);
  txt('fine',t('محاكاة تدريبية بالكامل. لا توجد بيانات حيّة أو قوائم عقوبات رسمية. حد البحث المكتوب ٥ مرات يوميًا لكل متصفح بتوقيت القاهرة.','Fully simulated. No live data or official lists. Five typed searches per browser per day, Cairo time.'));
- txt('read',t('خدمات تمويل التجارة والسفن ←','Explore trade finance services →'));$('read').href='/vessel-tracking-screening-egypt'+t('','-en')+'.html';
+
  txt('message','');meter();list();render()
 }
-$('language').onclick=()=>{ar=!ar;history.replaceState(null,'',location.pathname+(ar?'':'?lang=en'));ui()};
+$('language').onclick=()=>{ar=!ar;history.replaceState(null,'',location.pathname+(ar?'':'?lang=en')+location.hash);ui()};
 $('lookup').onsubmit=async e=>{
  e.preventDefault();const q=$('q').value.toUpperCase().replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[\s-]/g,'');
  if(!q)return;

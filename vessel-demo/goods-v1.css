@@ -1,0 +1,43 @@
+.tabs{gap:18px}.tabs button{line-height:1.35}.tabs button:focus-visible{outline-offset:-3px}.tabs button:target:not(:focus-visible){outline:none}
+#cargoView{padding:19px 21px 14px}
+.du-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.du-layout>div,.du-selects label{min-width:0}
+.du-form{border:1px solid #d3e3e9;border-radius:13px;padding:15px}
+.du-form h3,#du-report h3{font-size:18px;margin:0}
+#du-reset,#du-show-ship{color:#006c70;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+#du-lines{display:grid;gap:5px;margin:12px 0 16px}
+.du-line{text-align:start;padding:9px 10px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:600;font-size:14px;border:1px solid #e0e9ed}
+.du-line[aria-pressed=true]{border-color:#087d78;background:#edf9f8;box-shadow:inset 0 -2px #087d78}
+.du-badge{font-size:13px;font-weight:650;line-height:1.4;border-radius:6px;padding:3px 9px;flex:none;white-space:nowrap}
+.du-summary.hold,.du-badge.hold{color:#992d2b;background:#fff0ee}
+.du-summary.review,.du-badge.review{color:#855002;background:#fff3d8}
+.du-selects{display:grid;grid-template-columns:minmax(0,1fr) 78px;gap:10px}
+.du-selects label,fieldset legend{font-size:14px;font-weight:600;color:#34536a}
+.du-selects input,.du-selects select{font:inherit;margin-top:4px;width:100%;background:white;color:#0e3144;border:1px solid #b5cbd4;min-height:42px;border-radius:8px;padding:4px 8px}
+#du-qty[aria-invalid=true]{border-color:#ad3933}
+#du-qty-hint{font-size:14px;color:#9a3629}
+#du-select:focus{outline:2px solid #e1af54}
+.du-use{margin:8px 0 15px;font-size:14px}
+.du-form fieldset{margin:0;padding:5px 0 0;border:0;min-width:0}
+.du-form legend{padding:0}
+.du-form fieldset label{display:flex;gap:9px;align-items:center;cursor:pointer;padding:5px 0;font-size:15px}
+.du-form input[type=checkbox]{height:18px;width:18px;flex:none;accent-color:#00736b;margin:0}
+.du-actions{margin-top:14px}
+.du-actions .mini,.du-bottom .mini{min-height:36px;padding:6px 12px;text-align:start}
+#du-add,#du-switch,#go-goods{background:#006d71;color:white;border-color:transparent}
+#du-switch{width:100%;justify-content:center;min-height:42px;font-weight:600}
+.du-summary{padding:16px;border-radius:13px}
+.du-heading{display:flex;align-items:center;gap:9px;font-size:20px}
+.du-summary p{color:inherit;margin:6px 0}
+.du-summary b{font-size:15px}
+#du-detail{padding:5px 2px}
+#du-detail .row{padding:10px 0;border-bottom:1px solid #dbe8eb;font-size:15px}
+#du-detail p{font-size:15px;margin-top:11px}
+.du-bottom{border-top:1px solid #dbe8eb;display:flex;gap:15px;justify-content:space-between;align-items:center;padding-top:13px;margin-top:16px;color:#47687a;font-size:13px}
+.du-bottom button{flex-shrink:0}
+#du-report{display:none}
+@media(max-width:1160px){.tabs{gap:10px}.tabs button{font-size:14px}.du-layout{gap:12px}.du-form{padding:12px}#cargoView{padding:13px}.du-heading{font-size:18px}}
+@media(max-width:800px){.du-layout{grid-template-columns:1fr}.du-bottom{align-items:start;flex-direction:column}.du-selects select,.du-selects input{font-size:16px}.tabs{gap:5px}.tabs button{flex:1;justify-content:center;font-size:14px;text-align:center;padding-inline:2px}.tabs button svg{display:none}.du-form fieldset label{min-height:40px}.du-layout{gap:15px}.du-actions .mini{padding-inline:8px}}
+@media(max-width:460px){.tabs button{font-size:13px}.tabs{gap:2px}.tabs button:last-child{flex:1.35}.du-selects{grid-template-columns:minmax(0,1fr) 64px;gap:6px}.du-selects select{padding-inline:4px}.du-line{font-size:14px;padding:7px}.du-badge{font-size:12px}.du-form{padding:10px}#cargoView{padding:10px}.du-summary{padding:13px}.du-bottom button{max-width:100%}.du-heading{font-size:17px}.du-bottom{gap:9px}.cardhead{padding-inline:10px}}
+@media print{body[data-active="goods"]:before{content:'INTEGRYS CONSULTING    /    SHIPMENT REPORT    /    DEMO'}body[data-active="goods"] #screen{display:none!important}
+.du-layout,.du-bottom{display:none}#du-report{display:block}#du-report table{font-size:12px;line-height:1.35}#du-report p{margin:10px 0}#du-report tr{break-inside:avoid}#du-report td{padding:8px 5px}#du-report th:first-child{width:23%}#du-report th:nth-child(3){width:24%}#cargoView{padding:12px 16px}}
