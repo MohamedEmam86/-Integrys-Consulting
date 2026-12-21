@@ -1,0 +1,39 @@
+html:has(#voyage-promo){--vx-h:40px;scroll-padding-top:calc(77px + var(--vx-h))}
+html.voyage-dismissed:has(#voyage-promo){--vx-h:0px}
+#voyage-promo{display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(105deg,#06344a,#06535b 52%,#06344a);border-bottom:1px solid #75f4ce40;color:white;min-height:var(--vx-h);padding:1px 42px;line-height:1.25}
+#voyage-promo[hidden]{display:none}
+#voyage-promo a{display:flex;align-items:center;gap:10px;justify-content:center;color:white;min-height:36px;font-size:14px;letter-spacing:0;text-decoration:none}
+#voyage-promo a>span{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;justify-content:center}
+#voyage-promo small{font-size:13px;color:#c3e7e9}
+#voyage-promo a>b{background:#a1f5db;color:#043b44;padding:4px 12px;font-size:12px;border-radius:99px;white-space:nowrap}
+#voyage-promo a:hover strong{text-decoration:underline;text-underline-offset:3px}
+#voyage-promo svg{color:#9df9df;flex-shrink:0}
+#voyage-promo i{display:block;width:7px;height:7px;border-radius:50%;background:#8bffcd;box-shadow:0 0 0 4px #56ffb42e;flex-shrink:0}
+#voyage-close{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);width:36px;height:36px;color:#defcf8;display:grid;place-items:center;background:none;border:0;border-radius:50%;cursor:pointer;font:22px/1 Arial}
+#voyage-close:hover{background:#ffffff21}
+html:has(#voyage-promo) .hero .wrap{padding-top:calc(100px + var(--vx-h))}
+html:has(#voyage-promo) .ig-head .ig-menu{max-height:calc(100dvh - 92px - var(--vx-h))}
+html:has(#voyage-promo) .ig-mobile.mmenu{top:calc(65px + var(--vx-h))}
+.trade-copy a.voyage-link{display:inline-block;margin-top:10px;color:#7fefd0;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.voyage-invite{display:flex;justify-content:space-between;align-items:center;gap:18px;background:linear-gradient(125deg,#0b2a42,#075760);color:white;padding:21px 24px;border-radius:14px;margin:1.25rem 0;line-height:1.55}
+.voyage-invite strong{font-size:1.24rem;display:block}
+.voyage-invite span{display:block;margin-top:4px;color:#d2e8eb;font-size:1rem}
+.voyage-invite a{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:#073640;background:#92f4d5;padding:11px 16px;border-radius:9px;text-decoration:none;white-space:nowrap}
+.voyage-invite a:hover{text-decoration:underline}
+@media(max-width:720px){
+ html:has(#voyage-promo){--vx-h:52px}
+ #voyage-promo{padding-inline:12px 40px}
+ #voyage-promo a{gap:7px;font-size:13px;min-height:47px}
+ #voyage-promo a>span{display:grid;gap:1px;text-align:start}
+ #voyage-promo small{font-size:12px}
+ #voyage-promo a>b{padding:5px 8px;font-size:11px}
+ #voyage-close{inset-inline-end:2px}
+ .voyage-invite{flex-direction:column;align-items:stretch;padding:18px;gap:12px}
+ .voyage-invite a{justify-content:center}
+}
+@media(max-width:460px){#voyage-promo a>b{display:none}}
+@media(max-width:360px){#voyage-promo svg{display:none}#voyage-promo a{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){
+ #voyage-promo i{animation:voyage-signal 2.25s ease-in-out infinite}
+ @keyframes voyage-signal{0%,100%{opacity:.4;box-shadow:0 0 0 2px #68f3c126}50%{opacity:1;box-shadow:0 0 0 6px #68f3c136,0 0 18px #6effbdc4}}
+}
